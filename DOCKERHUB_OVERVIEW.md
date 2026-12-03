@@ -2,15 +2,34 @@
 
 Interfaz web ligera para administrar un servidor WireGuard sobre la imagen de [LinuxServer.io](https://github.com/linuxserver/docker-wireguard), con una experiencia inspirada en [wg-easy](https://github.com/wg-easy/wg-easy).
 
-> **`latest` y `beta` contienen la actualización de seguridad del 3 de diciembre de 2026 para Linux amd64.**
+> **Actualización de seguridad: `0.2.0+security.20261203` · Linux amd64.** Los canales `latest` y `beta` comparten el mismo índice OCI. Use `latest` para nuevas instalaciones.
 
-### Estado de seguridad verificado el 2026-12-03
+### Estado de seguridad — 2026-12-03
 
-- Scout registró **0 críticas, 4 altas, 2 medias y 1 baja** en 109 paquetes. Las actualizaciones de OpenSSL y Expat redujeron el total de 22 a 7 hallazgos.
-- El índice `sha256:25b0a19567e35cfac2e83ed98b5815b2f6cb2d3b75d46856150794fe42ff3845` incluye SBOM y procedencia.
-- El digest publicado superó las pruebas de GUI, API, túnel WireGuard entre contenedores y persistencia tras reinicio.
+La imagen incorpora una base LinuxServer actualizada sobre Alpine Linux 3.24, con OpenSSL (`libssl3` y `libcrypto3`) **3.5.10-r0**, Expat **2.11.0-r0** y BusyBox/`ssl_client` **1.37.0-r32**.
 
-El [informe de auditoría](https://github.com/aguilarbucket/Wireguard-GUI/blob/main/docs/scout-audit/2026-12-03.md) documenta los parches de Alpine, los hallazgos residuales y el digest anterior para reversión.
+| Docker Scout 1.28.0 | Imagen anterior | Imagen actual |
+| --- | ---: | ---: |
+| Críticas | 0 | 0 |
+| Altas | 13 | 4 |
+| Medias | 7 | 2 |
+| Bajas | 1 | 1 |
+| Sin severidad | 1 | 0 |
+| **Total** | **22** | **7** |
+| Paquetes del SBOM de ejecución | 108 | 109 |
+
+**Reducción del 68,2 % de hallazgos** frente al escaneo de la imagen anterior realizado para esta actualización. Los resultados corresponden al SBOM de ejecución, no a todas las capas distribuidas, y no constituyen una garantía de ausencia de vulnerabilidades.
+
+De los siete hallazgos residuales, el [OpenVEX](https://github.com/aguilarbucket/Wireguard-GUI/blob/main/docs/scout-audit/wireguard-gui-2026-12-03.vex.json) documenta tres correcciones ya presentes (musl, sudo y BusyBox) y un aviso no aplicable (la CLI de SQLite está ausente). Los tres hallazgos de Coreutils siguen pendientes de revisión en Alpine estable. La tabla conserva los siete hallazgos originales de Scout sin excluirlos por VEX.
+
+### Trazabilidad y validación
+
+- Índice OCI publicado: `sha256:25b0a19567e35cfac2e83ed98b5815b2f6cb2d3b75d46856150794fe42ff3845`, con SBOM y procedencia SLSA.
+- Compilación: [`d3280a0`](https://github.com/aguilarbucket/Wireguard-GUI/commit/d3280a0664c6c1b2e6e76a528a19fe0effcb4f92).
+- Validación documentada: 20 pruebas de Python, validación de Compose y regresión de GUI, API, handshake WireGuard entre contenedores y persistencia tras reinicio con el digest publicado.
+- Alcance: Docker Desktop, Linux amd64. La navegación móvil mediante full tunnel no se volvió a validar en esta regresión.
+
+El [informe de auditoría y evidencias](https://github.com/aguilarbucket/Wireguard-GUI/blob/main/docs/scout-audit/2026-12-03.md) incluye los detalles técnicos, el manifiesto de plataforma y el digest anterior para reversión. Para despliegues críticos, fije un digest validado en lugar de depender de una etiqueta móvil.
 
 ## Inicio rápido
 
@@ -181,7 +200,7 @@ No reutilice un peer en varios dispositivos. Deshabilite o elimine inmediatament
 
 ## Actualizar y respaldar
 
-Fije una etiqueta validada en producción. Antes de actualizar, respalde `./config` de forma cifrada:
+Fije un digest validado en producción. `latest` y `beta` son etiquetas móviles y actualmente apuntan al mismo índice; cambiar a `beta` no revierte esta actualización. Antes de actualizar, respalde `./config` de forma cifrada:
 
 ```bash
 docker compose stop wireguard-gui
@@ -202,6 +221,7 @@ docker compose up -d --no-build
 - El contenedor utiliza `NET_ADMIN`, pero no requiere `privileged`, `SYS_ADMIN` ni el socket Docker.
 - `.env`, `./config`, claves y perfiles de clientes no forman parte de la imagen.
 - [Auditoría, mitigaciones y evidencia](https://github.com/aguilarbucket/Wireguard-GUI/blob/main/docs/scout-audit/2026-12-03.md).
+- [OpenVEX del manifiesto Linux amd64](https://github.com/aguilarbucket/Wireguard-GUI/blob/main/docs/scout-audit/wireguard-gui-2026-12-03.vex.json).
 - Código, documentación completa y reporte técnico: [github.com/aguilarbucket/Wireguard-GUI](https://github.com/aguilarbucket/Wireguard-GUI).
 - Base técnica: [LinuxServer/docker-wireguard](https://github.com/linuxserver/docker-wireguard).
 - Referencia funcional y de experiencia: [wg-easy](https://github.com/wg-easy/wg-easy).
