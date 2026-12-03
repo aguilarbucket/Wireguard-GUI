@@ -2,16 +2,15 @@
 
 Interfaz web ligera para administrar un servidor WireGuard sobre la imagen de [LinuxServer.io](https://github.com/linuxserver/docker-wireguard), con una experiencia inspirada en [wg-easy](https://github.com/wg-easy/wg-easy).
 
-> **`latest` contiene la versión auditada para Linux amd64.** `beta` conserva la compilación anterior. `alpha` es una referencia histórica.
+> **`latest` y `beta` contienen la actualización de seguridad del 3 de diciembre de 2026 para Linux amd64.**
 
-### Estado de seguridad verificado el 2026-11-18
+### Estado de seguridad verificado el 2026-12-03
 
-- Scout registró **0 críticas, 7 altas, 3 medias y 1 baja** en 108 paquetes de `latest`. La retirada de `net-tools` mitigó CVE-2025-46836.
-- El índice publicado es `sha256:ea4a54ef5e61007c51ff44b034ceeed0afdcc9a7c5109c9f0afe78922f8ffc59` e incluye SBOM y procedencia.
-- La imagen publicada superó las pruebas de GUI, API, túnel WireGuard y persistencia tras reinicio en Docker Desktop con Linux amd64.
-- `alpha` contiene **11 críticas, 51 altas, 45 medias y 11 bajas** según su inventario histórico.
+- Scout registró **0 críticas, 4 altas, 2 medias y 1 baja** en 109 paquetes. Las actualizaciones de OpenSSL y Expat redujeron el total de 22 a 7 hallazgos.
+- El índice `sha256:25b0a19567e35cfac2e83ed98b5815b2f6cb2d3b75d46856150794fe42ff3845` incluye SBOM y procedencia.
+- El digest publicado superó las pruebas de GUI, API, túnel WireGuard entre contenedores y persistencia tras reinicio.
 
-Alpine confirma dos backports ya instalados, en `musl` y `sudo`. Una alerta corresponde a la CLI SQLite, ausente de la imagen. Los ocho hallazgos de Coreutils y OpenSSL siguen pendientes de revisiones en Alpine v3.24 estable. [Informe de auditoría y evidencias](https://github.com/aguilarbucket/Wireguard-GUI/blob/main/docs/scout-audit/INFORME.md).
+El [informe de auditoría](https://github.com/aguilarbucket/Wireguard-GUI/blob/main/docs/scout-audit/2026-12-03.md) documenta los parches de Alpine, los hallazgos residuales y el digest anterior para reversión.
 
 ## Inicio rápido
 
@@ -65,7 +64,7 @@ services:
 ### `.env`
 
 ```dotenv
-# Canal recomendado. beta conserva la versión anterior.
+# Canal recomendado. beta se usa para validar futuras actualizaciones.
 IMAGE_TAG=latest
 
 # Obligatorio: use una frase única de al menos 12 caracteres; se recomiendan 16 o más.
@@ -108,7 +107,7 @@ TRUSTED_PROXY_COUNT=0
 
 | Variable | Qué debe colocar | Errores frecuentes |
 | --- | --- | --- |
-| `IMAGE_TAG` | `latest` normalmente; `beta` para volver a la versión anterior. | Usar `alpha`, que se conserva sólo como referencia histórica. |
+| `IMAGE_TAG` | `latest` normalmente. Use `beta` para validar futuras actualizaciones. | Suponer que una etiqueta móvil fija un digest. |
 | `ADMIN_PASSWORD` | Contraseña única de 12+ caracteres. | Dejar el placeholder. Cambiarla en `.env` después del primer arranque no reemplaza la almacenada en `./config`. |
 | `SERVER_ENDPOINT` | IP pública o DNS como `vpn.example.com`. | Agregar `https://`, una ruta o `:51820`. El puerto se configura aparte. |
 | `SERVER_PORT` | Puerto UDP externo e interno, normalmente `51820`. | Abrir sólo TCP o usar un puerto diferente en el router y el cliente. |
@@ -202,7 +201,7 @@ docker compose up -d --no-build
 - La administración se publica sólo en `127.0.0.1` por defecto.
 - El contenedor utiliza `NET_ADMIN`, pero no requiere `privileged`, `SYS_ADMIN` ni el socket Docker.
 - `.env`, `./config`, claves y perfiles de clientes no forman parte de la imagen.
-- [Auditoría, mitigaciones y evidencia](https://github.com/aguilarbucket/Wireguard-GUI/blob/main/docs/scout-audit/INFORME.md).
+- [Auditoría, mitigaciones y evidencia](https://github.com/aguilarbucket/Wireguard-GUI/blob/main/docs/scout-audit/2026-12-03.md).
 - Código, documentación completa y reporte técnico: [github.com/aguilarbucket/Wireguard-GUI](https://github.com/aguilarbucket/Wireguard-GUI).
 - Base técnica: [LinuxServer/docker-wireguard](https://github.com/linuxserver/docker-wireguard).
 - Referencia funcional y de experiencia: [wg-easy](https://github.com/wg-easy/wg-easy).

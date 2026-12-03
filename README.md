@@ -4,7 +4,7 @@ Interfaz web ligera y autocontenida para administrar un servidor WireGuard sobre
 
 > Estado: candidata técnica. La construcción, el arranque, la interfaz `wg0` y una conexión externa desde un cliente iOS sobre red móvil fueron verificados en Docker Desktop/WSL2. Valide igualmente el comportamiento en su propio router, proveedor de Internet y sistema operativo antes de usarlo en producción.
 
-> `latest` contiene la versión auditada de noviembre de 2026 para Linux amd64. `beta` conserva la versión anterior. Consulte el [informe de seguridad](docs/scout-audit/INFORME.md).
+> `latest` y `beta` contienen la actualización de seguridad del 3 de diciembre de 2026 para Linux amd64. Consulte el [informe de seguridad](docs/scout-audit/2026-12-03.md).
 
 ## Arquitectura
 
@@ -74,7 +74,7 @@ Edite `.env` antes del primer arranque. El archivo real está excluido de Git po
 
 | Variable | Valor recomendado | Descripción |
 | --- | --- | --- |
-| `IMAGE_TAG` | `latest` | Canal recomendado. `beta` conserva la versión anterior y `alpha` es histórico. |
+| `IMAGE_TAG` | `latest` | Canal recomendado. `beta` se usa para validar futuras actualizaciones. |
 | `ADMIN_PASSWORD` | frase única de 16+ caracteres | Contraseña inicial de la GUI. Sólo se utiliza para inicializar un volumen nuevo. |
 | `SERVER_ENDPOINT` | `vpn.example.com` | IP pública o nombre DNS público del servidor, sin `http://`, `https://`, ruta ni puerto. |
 | `SERVER_PORT` | `51820` | Puerto UDP publicado por Docker, abierto en el firewall y reenviado por el router. |
@@ -134,7 +134,7 @@ docker compose logs --no-log-prefix wireguard-gui
 docker exec wireguard-gui wg show
 ```
 
-`IMAGE_TAG=latest` selecciona la versión auditada. `IMAGE_TAG=beta` selecciona la versión anterior. `alpha` se conserva únicamente como referencia histórica. [Imagen en Docker Hub](https://hub.docker.com/r/alejandroromeroa/wireguard-gui).
+`IMAGE_TAG=latest` selecciona la versión recomendada. `beta` se usa para validar futuras actualizaciones y actualmente apunta al mismo digest. [Imagen en Docker Hub](https://hub.docker.com/r/alejandroromeroa/wireguard-gui).
 
 ### 5. Construir localmente
 
@@ -250,7 +250,7 @@ docker compose ps
 docker exec wireguard-gui wg show
 ```
 
-Evite actualizaciones automáticas sin supervisión. `latest` y `beta` son etiquetas móviles; para despliegues críticos use una etiqueta numerada o un digest que haya validado. No use `alpha`: se conserva como referencia histórica vulnerable.
+Evite actualizaciones automáticas sin supervisión. Para despliegues críticos fije un digest validado. El [informe de seguridad](docs/scout-audit/2026-12-03.md) registra el digest anterior para reversión.
 
 ### Backup y restauración
 

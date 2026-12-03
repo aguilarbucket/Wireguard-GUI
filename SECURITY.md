@@ -2,9 +2,9 @@
 
 ## Estado de la imagen publicada
 
-`latest` apunta a `sha256:ea4a54ef5e61007c51ff44b034ceeed0afdcc9a7c5109c9f0afe78922f8ffc59` en Linux amd64. `beta` conserva el índice anterior, `sha256:588a5bfbbc105612dc320e3f558b5a5145efd56601bb337d9b1d57e9ef0a31d5`. El inventario y las mitigaciones están en el [informe de auditoría](docs/scout-audit/INFORME.md).
+`latest` y `beta` apuntan a `sha256:25b0a19567e35cfac2e83ed98b5815b2f6cb2d3b75d46856150794fe42ff3845` en Linux amd64. Consulte el [informe de auditoría](docs/scout-audit/2026-12-03.md) y el [OpenVEX del digest](docs/scout-audit/wireguard-gui-2026-12-03.vex.json).
 
-`alpha` conserva intencionalmente una compilación histórica con vulnerabilidades conocidas y no debe desplegarse. Para instalaciones nuevas use `latest`; para despliegues críticos fije un digest que haya validado.
+Para instalaciones nuevas use `latest`. Para despliegues críticos fije un digest validado.
 
 ## Reporte responsable
 
