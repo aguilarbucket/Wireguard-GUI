@@ -1,0 +1,19 @@
+BROWSER msedge 158.0.4370.61
+IMAGE docker.io/alejandroromeroa/wireguard-gui@sha256:b215f557ccd0299ec1636a3ed5f2a6f1089eb59a6360883723b63c48734c8d73
+PASS health, login, GUI assets and JavaScript, authenticated API, CSRF
+PASS create from GUI, config and QR, WireGuard handshake, ICMP 3/3 and traffic counters
+PASS enable and disable in kernel, restart with preserved state and key, client reconnection and peer deletion
+PASS browser JavaScript without page errors
+PASS isolated Docker resources removed
+IMAGE wireguard-gui@sha256:dd168ef4770aead7ff882b784f193a15635243ff7bd0d7e551c72a24e6b3b2dc
+PASS health, login, GUI assets and JavaScript, authenticated API, CSRF
+PASS create from GUI, config and QR, WireGuard handshake, ICMP 3/3 and traffic counters
+PASS enable and disable in kernel, restart with preserved state and key, client reconnection and peer deletion
+PASS browser JavaScript without page errors
+PASS isolated Docker resources removed
+IMAGE wireguard-gui@sha256:127d2ccdb7507581279613d769ed52854d1f9cda62006449b7f4528be26d03a8
+PASS health, login, GUI assets and JavaScript, authenticated API, CSRF
+PASS create from GUI, config and QR, WireGuard handshake, ICMP 3/3 and traffic counters
+PASS enable and disable in kernel, restart with preserved state and key, client reconnection and peer deletion
+PASS browser JavaScript without page errors
+PASS isolated Docker resources removed

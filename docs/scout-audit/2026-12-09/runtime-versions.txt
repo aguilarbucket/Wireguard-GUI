@@ -1,0 +1,48 @@
+IMAGE wireguard-gui@sha256:dd168ef4770aead7ff882b784f193a15635243ff7bd0d7e551c72a24e6b3b2dc
+3.24.4
+acl-libs-2.3.2-r1
+busybox-1.37.0-r32
+busybox-binsh-1.37.0-r32
+coreutils-9.11-r0
+coreutils-env-9.11-r0
+coreutils-fmt-9.11-r0
+coreutils-sha512sum-9.11-r0
+libattr-2.5.2-r2
+libcrypto3-3.5.10-r0
+libffi-3.8.3-r0
+libssl3-3.5.10-r0
+python3-3.14.11-r0
+python3-ndbm-3.14.11-r0
+python3-pyc-3.14.11-r0
+python3-pycache-pyc0-3.14.11-r0
+sqlite-libs-3.54.1-r0
+ssl_client-1.37.0-r32
+xz-libs-5.8.5-r0
+CoreDNS, net-tools, mii-tool, SQLite CLI and BusyBox OpenRC httpd absent
+/bin/netstat
+/usr/bin/wg
+/usr/sbin/iptables
+/etc/sudoers: parsed OK
+/etc/sudoers.d/wggui: parsed OK
+3.54.1 OpenSSL 3.5.10 1 Dec 2026
+IMAGE wireguard-gui@sha256:127d2ccdb7507581279613d769ed52854d1f9cda62006449b7f4528be26d03a8
+3.24.4
+busybox-1.37.0-r32
+busybox-binsh-1.37.0-r32
+libcrypto3-3.5.10-r0
+libffi-3.8.3-r0
+libssl3-3.5.10-r0
+python3-3.14.11-r0
+python3-ndbm-3.14.11-r0
+python3-pyc-3.14.11-r0
+python3-pycache-pyc0-3.14.11-r0
+sqlite-libs-3.54.1-r0
+ssl_client-1.37.0-r32
+xz-libs-5.8.5-r0
+CoreDNS, net-tools, mii-tool, SQLite CLI and BusyBox OpenRC httpd absent
+/bin/netstat
+/usr/bin/wg
+/usr/sbin/iptables
+/etc/sudoers: parsed OK
+/etc/sudoers.d/wggui: parsed OK
+3.54.1 OpenSSL 3.5.10 1 Dec 2026

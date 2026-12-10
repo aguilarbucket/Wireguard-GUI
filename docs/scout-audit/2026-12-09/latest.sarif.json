@@ -1,0 +1,692 @@
+{
+  "version": "2.1.0",
+  "$schema": "https://raw.githubusercontent.com/oasis-tcs/sarif-spec/main/sarif-2.1/schema/sarif-schema-2.1.0.json",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "fullName": "Docker Scout",
+          "informationUri": "https://docker.com/products/docker-scout",
+          "name": "docker scout",
+          "rules": [
+            {
+              "id": "CVE-2026-56392",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-56392"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-56392?s=alpine&n=coreutils&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C%3D9.11-r0",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                   |\n|Package         pkg:apk/alpine/coreutils@9.11-r0?arch=x86_64&distro=alpine-3.24.4  |\n|Affected range  <=9.11-r0                                                          |\n|Fixed version   not fixed                                                          |\n"
+              },
+              "properties": {
+                "affected_version": "<=9.11-r0",
+                "cvssV3_severity": "LOW",
+                "fixed_version": "not fixed",
+                "purls": [
+                  "pkg:apk/alpine/coreutils@9.11-r0?arch=x86_64&distro=alpine-3.24.4"
+                ],
+                "security-severity": "1.8",
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-16052",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-16052"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-16052?s=alpine&n=python3&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C3.14.11-r0",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                    |\n|Package         pkg:apk/alpine/python3@3.14.10-r2?arch=x86_64&distro=alpine-3.24.4  |\n|Affected range  <3.14.11-r0                                                         |\n|Fixed version   3.14.11-r0                                                          |\n"
+              },
+              "properties": {
+                "affected_version": "<3.14.11-r0",
+                "cvssV3_severity": "LOW",
+                "fixed_version": "3.14.11-r0",
+                "purls": [
+                  "pkg:apk/alpine/python3@3.14.10-r2?arch=x86_64&distro=alpine-3.24.4"
+                ],
+                "security-severity": "2.3",
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2016-2781",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2016-2781"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2016-2781?s=alpine&n=coreutils&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C%3D9.11-r0",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                   |\n|Package         pkg:apk/alpine/coreutils@9.11-r0?arch=x86_64&distro=alpine-3.24.4  |\n|Affected range  <=9.11-r0                                                          |\n|Fixed version   not fixed                                                          |\n"
+              },
+              "properties": {
+                "affected_version": "<=9.11-r0",
+                "cvssV3_severity": "MEDIUM",
+                "fixed_version": "not fixed",
+                "purls": [
+                  "pkg:apk/alpine/coreutils@9.11-r0?arch=x86_64&distro=alpine-3.24.4"
+                ],
+                "security-severity": "4.6",
+                "tags": [
+                  "MEDIUM"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-56391",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-56391"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-56391?s=alpine&n=coreutils&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C%3D9.11-r0",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                   |\n|Package         pkg:apk/alpine/coreutils@9.11-r0?arch=x86_64&distro=alpine-3.24.4  |\n|Affected range  <=9.11-r0                                                          |\n|Fixed version   not fixed                                                          |\n"
+              },
+              "properties": {
+                "affected_version": "<=9.11-r0",
+                "cvssV3_severity": "MEDIUM",
+                "fixed_version": "not fixed",
+                "purls": [
+                  "pkg:apk/alpine/coreutils@9.11-r0?arch=x86_64&distro=alpine-3.24.4"
+                ],
+                "security-severity": "4.6",
+                "tags": [
+                  "MEDIUM"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-115791",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-115791"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-115791?s=alpine&n=python3&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C3.14.11-r0",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                    |\n|Package         pkg:apk/alpine/python3@3.14.10-r2?arch=x86_64&distro=alpine-3.24.4  |\n|Affected range  <3.14.11-r0                                                         |\n|Fixed version   3.14.11-r0                                                          |\n"
+              },
+              "properties": {
+                "affected_version": "<3.14.11-r0",
+                "cvssV3_severity": "MEDIUM",
+                "fixed_version": "3.14.11-r0",
+                "purls": [
+                  "pkg:apk/alpine/python3@3.14.10-r2?arch=x86_64&distro=alpine-3.24.4"
+                ],
+                "security-severity": "5.3",
+                "tags": [
+                  "MEDIUM"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-116566",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-116566"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-116566?s=alpine&n=python3&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C3.14.11-r0",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                    |\n|Package         pkg:apk/alpine/python3@3.14.10-r2?arch=x86_64&distro=alpine-3.24.4  |\n|Affected range  <3.14.11-r0                                                         |\n|Fixed version   3.14.11-r0                                                          |\n"
+              },
+              "properties": {
+                "affected_version": "<3.14.11-r0",
+                "cvssV3_severity": "MEDIUM",
+                "fixed_version": "3.14.11-r0",
+                "purls": [
+                  "pkg:apk/alpine/python3@3.14.10-r2?arch=x86_64&distro=alpine-3.24.4"
+                ],
+                "security-severity": "5.3",
+                "tags": [
+                  "MEDIUM"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-107784",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-107784"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-107784?s=alpine&n=python3&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C3.14.11-r0",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                    |\n|Package         pkg:apk/alpine/python3@3.14.10-r2?arch=x86_64&distro=alpine-3.24.4  |\n|Affected range  <3.14.11-r0                                                         |\n|Fixed version   3.14.11-r0                                                          |\n"
+              },
+              "properties": {
+                "affected_version": "<3.14.11-r0",
+                "cvssV3_severity": "MEDIUM",
+                "fixed_version": "3.14.11-r0",
+                "purls": [
+                  "pkg:apk/alpine/python3@3.14.10-r2?arch=x86_64&distro=alpine-3.24.4"
+                ],
+                "security-severity": "6.3",
+                "tags": [
+                  "MEDIUM"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-115559",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-115559"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-115559?s=alpine&n=python3&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C3.14.11-r0",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                    |\n|Package         pkg:apk/alpine/python3@3.14.10-r2?arch=x86_64&distro=alpine-3.24.4  |\n|Affected range  <3.14.11-r0                                                         |\n|Fixed version   3.14.11-r0                                                          |\n"
+              },
+              "properties": {
+                "affected_version": "<3.14.11-r0",
+                "cvssV3_severity": "MEDIUM",
+                "fixed_version": "3.14.11-r0",
+                "purls": [
+                  "pkg:apk/alpine/python3@3.14.10-r2?arch=x86_64&distro=alpine-3.24.4"
+                ],
+                "security-severity": "6.3",
+                "tags": [
+                  "MEDIUM"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-124249",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-124249"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-124249?s=alpine&n=python3&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C3.14.11-r0",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                    |\n|Package         pkg:apk/alpine/python3@3.14.10-r2?arch=x86_64&distro=alpine-3.24.4  |\n|Affected range  <3.14.11-r0                                                         |\n|Fixed version   3.14.11-r0                                                          |\n"
+              },
+              "properties": {
+                "affected_version": "<3.14.11-r0",
+                "cvssV3_severity": "MEDIUM",
+                "fixed_version": "3.14.11-r0",
+                "purls": [
+                  "pkg:apk/alpine/python3@3.14.10-r2?arch=x86_64&distro=alpine-3.24.4"
+                ],
+                "security-severity": "6.3",
+                "tags": [
+                  "MEDIUM"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-96512",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-96512"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-96512?s=alpine&n=sudo&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C1.9.17_p2-r4",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                   |\n|Package         pkg:apk/alpine/sudo@1.9.17_p2-r2?arch=x86_64&distro=alpine-3.24.4  |\n|Affected range  <1.9.17_p2-r4                                                      |\n|Fixed version   1.9.17_p2-r4                                                       |\n"
+              },
+              "properties": {
+                "affected_version": "<1.9.17_p2-r4",
+                "cvssV3_severity": "HIGH",
+                "fixed_version": "1.9.17_p2-r4",
+                "purls": [
+                  "pkg:apk/alpine/sudo@1.9.17_p2-r2?arch=x86_64&distro=alpine-3.24.4"
+                ],
+                "security-severity": "7.8",
+                "tags": [
+                  "HIGH"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-107891",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-107891"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-107891?s=alpine&n=musl&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C1.2.6-r6",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                               |\n|Package         pkg:apk/alpine/musl@1.2.6-r3?arch=x86_64&distro=alpine-3.24.4  |\n|Affected range  <1.2.6-r6                                                      |\n|Fixed version   1.2.6-r6                                                       |\n"
+              },
+              "properties": {
+                "affected_version": "<1.2.6-r6",
+                "cvssV3_severity": "HIGH",
+                "fixed_version": "1.2.6-r6",
+                "purls": [
+                  "pkg:apk/alpine/musl@1.2.6-r3?arch=x86_64&distro=alpine-3.24.4"
+                ],
+                "security-severity": "8.1",
+                "tags": [
+                  "HIGH"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-119170",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-119170"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-119170?s=alpine&n=python3&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C3.14.11-r0",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                    |\n|Package         pkg:apk/alpine/python3@3.14.10-r2?arch=x86_64&distro=alpine-3.24.4  |\n|Affected range  <3.14.11-r0                                                         |\n|Fixed version   3.14.11-r0                                                          |\n"
+              },
+              "properties": {
+                "affected_version": "<3.14.11-r0",
+                "cvssV3_severity": "HIGH",
+                "fixed_version": "3.14.11-r0",
+                "purls": [
+                  "pkg:apk/alpine/python3@3.14.10-r2?arch=x86_64&distro=alpine-3.24.4"
+                ],
+                "security-severity": "8.2",
+                "tags": [
+                  "HIGH"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-119586",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-119586"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-119586?s=alpine&n=sqlite&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C%3D3.53.4-r0",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                                       |\n|Package         pkg:apk/alpine/sqlite-libs@3.53.4-r0?arch=x86_64&distro=alpine-3.24.4&upstream=sqlite  |\n|Affected range  <=3.53.4-r0                                                                            |\n|Fixed version   not fixed                                                                              |\n"
+              },
+              "properties": {
+                "affected_version": "<=3.53.4-r0",
+                "cvssV3_severity": "HIGH",
+                "fixed_version": "not fixed",
+                "purls": [
+                  "pkg:apk/alpine/sqlite-libs@3.53.4-r0?arch=x86_64&distro=alpine-3.24.4&upstream=sqlite"
+                ],
+                "security-severity": "8.5",
+                "tags": [
+                  "HIGH"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-140044",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-140044"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-140044?s=alpine&n=busybox&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C1.38.0-r9",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                                        |\n|Package         pkg:apk/alpine/ssl_client@1.37.0-r32?arch=x86_64&distro=alpine-3.24.4&upstream=busybox  |\n|Affected range  <1.38.0-r9                                                                              |\n|Fixed version   1.38.0-r9                                                                               |\n"
+              },
+              "properties": {
+                "affected_version": "<1.38.0-r9",
+                "cvssV3_severity": "HIGH",
+                "fixed_version": "1.38.0-r9",
+                "purls": [
+                  "pkg:apk/alpine/ssl_client@1.37.0-r32?arch=x86_64&distro=alpine-3.24.4&upstream=busybox"
+                ],
+                "security-severity": "8.7",
+                "tags": [
+                  "HIGH"
+                ]
+              }
+            }
+          ],
+          "version": "1.28.0"
+        }
+      },
+      "results": [
+        {
+          "ruleId": "CVE-2026-56392",
+          "ruleIndex": 0,
+          "kind": "fail",
+          "level": "note",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-56392                                                     \nSeverity         :LOW                                                                \nPackage          :pkg:apk/alpine/coreutils@9.11-r0?arch=x86_64&distro=alpine-3.24.4  \nAffected range   :<=9.11-r0                                                          \nFixed version    :not fixed                                                          \nEPSS Score       :0.001460                                                           \nEPSS Percentile  :0.039610                                                           \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Dockerfile"
+                },
+                "region": {
+                  "startLine": 2,
+                  "startColumn": 1,
+                  "endLine": 2,
+                  "endColumn": 36
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-16052",
+          "ruleIndex": 1,
+          "kind": "fail",
+          "level": "note",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-16052                                                      \nSeverity         :LOW                                                                 \nPackage          :pkg:apk/alpine/python3@3.14.10-r2?arch=x86_64&distro=alpine-3.24.4  \nAffected range   :<3.14.11-r0                                                         \nFixed version    :3.14.11-r0                                                          \nEPSS Score       :0.003760                                                            \nEPSS Percentile  :0.336410                                                            \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Dockerfile"
+                },
+                "region": {
+                  "startLine": 46,
+                  "startColumn": 1,
+                  "endLine": 49,
+                  "endColumn": 39
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2016-2781",
+          "ruleIndex": 2,
+          "kind": "fail",
+          "level": "warning",
+          "message": {
+            "text": "Vulnerability    :CVE-2016-2781                                                      \nSeverity         :MEDIUM                                                             \nPackage          :pkg:apk/alpine/coreutils@9.11-r0?arch=x86_64&distro=alpine-3.24.4  \nAffected range   :<=9.11-r0                                                          \nFixed version    :not fixed                                                          \nEPSS Score       :0.004250                                                           \nEPSS Percentile  :0.386640                                                           \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Dockerfile"
+                },
+                "region": {
+                  "startLine": 2,
+                  "startColumn": 1,
+                  "endLine": 2,
+                  "endColumn": 36
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-56391",
+          "ruleIndex": 3,
+          "kind": "fail",
+          "level": "warning",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-56391                                                     \nSeverity         :MEDIUM                                                             \nPackage          :pkg:apk/alpine/coreutils@9.11-r0?arch=x86_64&distro=alpine-3.24.4  \nAffected range   :<=9.11-r0                                                          \nFixed version    :not fixed                                                          \nEPSS Score       :0.001310                                                           \nEPSS Percentile  :0.028500                                                           \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Dockerfile"
+                },
+                "region": {
+                  "startLine": 2,
+                  "startColumn": 1,
+                  "endLine": 2,
+                  "endColumn": 36
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-115791",
+          "ruleIndex": 4,
+          "kind": "fail",
+          "level": "warning",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-115791                                                     \nSeverity         :MEDIUM                                                              \nPackage          :pkg:apk/alpine/python3@3.14.10-r2?arch=x86_64&distro=alpine-3.24.4  \nAffected range   :<3.14.11-r0                                                         \nFixed version    :3.14.11-r0                                                          \nEPSS Score       :0.001610                                                            \nEPSS Percentile  :0.053910                                                            \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Dockerfile"
+                },
+                "region": {
+                  "startLine": 46,
+                  "startColumn": 1,
+                  "endLine": 49,
+                  "endColumn": 39
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-116566",
+          "ruleIndex": 5,
+          "kind": "fail",
+          "level": "warning",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-116566                                                     \nSeverity         :MEDIUM                                                              \nPackage          :pkg:apk/alpine/python3@3.14.10-r2?arch=x86_64&distro=alpine-3.24.4  \nAffected range   :<3.14.11-r0                                                         \nFixed version    :3.14.11-r0                                                          \nEPSS Score       :0.002580                                                            \nEPSS Percentile  :0.185400                                                            \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Dockerfile"
+                },
+                "region": {
+                  "startLine": 46,
+                  "startColumn": 1,
+                  "endLine": 49,
+                  "endColumn": 39
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-107784",
+          "ruleIndex": 6,
+          "kind": "fail",
+          "level": "warning",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-107784                                                     \nSeverity         :MEDIUM                                                              \nPackage          :pkg:apk/alpine/python3@3.14.10-r2?arch=x86_64&distro=alpine-3.24.4  \nAffected range   :<3.14.11-r0                                                         \nFixed version    :3.14.11-r0                                                          \nEPSS Score       :0.011980                                                            \nEPSS Percentile  :0.692720                                                            \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Dockerfile"
+                },
+                "region": {
+                  "startLine": 46,
+                  "startColumn": 1,
+                  "endLine": 49,
+                  "endColumn": 39
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-115559",
+          "ruleIndex": 7,
+          "kind": "fail",
+          "level": "warning",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-115559                                                     \nSeverity         :MEDIUM                                                              \nPackage          :pkg:apk/alpine/python3@3.14.10-r2?arch=x86_64&distro=alpine-3.24.4  \nAffected range   :<3.14.11-r0                                                         \nFixed version    :3.14.11-r0                                                          \nEPSS Score       :0.002010                                                            \nEPSS Percentile  :0.104470                                                            \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Dockerfile"
+                },
+                "region": {
+                  "startLine": 46,
+                  "startColumn": 1,
+                  "endLine": 49,
+                  "endColumn": 39
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-124249",
+          "ruleIndex": 8,
+          "kind": "fail",
+          "level": "warning",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-124249                                                     \nSeverity         :MEDIUM                                                              \nPackage          :pkg:apk/alpine/python3@3.14.10-r2?arch=x86_64&distro=alpine-3.24.4  \nAffected range   :<3.14.11-r0                                                         \nFixed version    :3.14.11-r0                                                          \nEPSS Score       :0.002620                                                            \nEPSS Percentile  :0.190370                                                            \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Dockerfile"
+                },
+                "region": {
+                  "startLine": 46,
+                  "startColumn": 1,
+                  "endLine": 49,
+                  "endColumn": 39
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-96512",
+          "ruleIndex": 9,
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-96512                                                     \nSeverity         :HIGH                                                               \nPackage          :pkg:apk/alpine/sudo@1.9.17_p2-r2?arch=x86_64&distro=alpine-3.24.4  \nAffected range   :<1.9.17_p2-r4                                                      \nFixed version    :1.9.17_p2-r4                                                       \nEPSS Score       :0.003210                                                           \nEPSS Percentile  :0.269620                                                           \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Dockerfile"
+                },
+                "region": {
+                  "startLine": 46,
+                  "startColumn": 1,
+                  "endLine": 49,
+                  "endColumn": 39
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-107891",
+          "ruleIndex": 10,
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-107891                                                \nSeverity         :HIGH                                                           \nPackage          :pkg:apk/alpine/musl@1.2.6-r3?arch=x86_64&distro=alpine-3.24.4  \nAffected range   :<1.2.6-r6                                                      \nFixed version    :1.2.6-r6                                                       \nEPSS Score       :0.005490                                                       \nEPSS Percentile  :0.474590                                                       \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Dockerfile"
+                },
+                "region": {
+                  "startLine": 2,
+                  "startColumn": 1,
+                  "endLine": 2,
+                  "endColumn": 36
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-119170",
+          "ruleIndex": 11,
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-119170                                                     \nSeverity         :HIGH                                                                \nPackage          :pkg:apk/alpine/python3@3.14.10-r2?arch=x86_64&distro=alpine-3.24.4  \nAffected range   :<3.14.11-r0                                                         \nFixed version    :3.14.11-r0                                                          \nEPSS Score       :0.004700                                                            \nEPSS Percentile  :0.422980                                                            \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Dockerfile"
+                },
+                "region": {
+                  "startLine": 46,
+                  "startColumn": 1,
+                  "endLine": 49,
+                  "endColumn": 39
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-119586",
+          "ruleIndex": 12,
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-119586                                                                        \nSeverity         :HIGH                                                                                   \nPackage          :pkg:apk/alpine/sqlite-libs@3.53.4-r0?arch=x86_64&distro=alpine-3.24.4&upstream=sqlite  \nAffected range   :<=3.53.4-r0                                                                            \nFixed version    :not fixed                                                                              \nEPSS Score       :0.015770                                                                               \nEPSS Percentile  :0.764200                                                                               \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Dockerfile"
+                },
+                "region": {
+                  "startLine": 46,
+                  "startColumn": 1,
+                  "endLine": 49,
+                  "endColumn": 39
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-140044",
+          "ruleIndex": 13,
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-140044                                                                         \nSeverity         :HIGH                                                                                    \nPackage          :pkg:apk/alpine/ssl_client@1.37.0-r32?arch=x86_64&distro=alpine-3.24.4&upstream=busybox  \nAffected range   :<1.38.0-r9                                                                              \nFixed version    :1.38.0-r9                                                                               \nEPSS Score       :0.007260                                                                                \nEPSS Percentile  :0.555940                                                                                \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Dockerfile"
+                },
+                "region": {
+                  "startLine": 46,
+                  "startColumn": 1,
+                  "endLine": 49,
+                  "endColumn": 39
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

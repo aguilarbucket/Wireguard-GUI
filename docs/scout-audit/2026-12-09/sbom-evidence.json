@@ -1,0 +1,169 @@
+{
+  "latest": {
+    "index": "sha256:25b0a19567e35cfac2e83ed98b5815b2f6cb2d3b75d46856150794fe42ff3845",
+    "linux_amd64_manifest": "sha256:b215f557ccd0299ec1636a3ed5f2a6f1089eb59a6360883723b63c48734c8d73",
+    "sbom_creators": [
+      "Organization: Anchore, Inc",
+      "Tool: syft-v1.51.0",
+      "Tool: buildkit-v0.34.2"
+    ]
+  },
+  "candidate": {
+    "index": "sha256:dd168ef4770aead7ff882b784f193a15635243ff7bd0d7e551c72a24e6b3b2dc",
+    "linux_amd64_manifest": "sha256:8b29b40fa061eb285941a63a6c35dc9c18981527d5b5825f9267bb8a58f746de",
+    "attestation": "sha256:f9c8bcd718e65331e7dd26a3c1e7da1ff9b98db84a5ff61fe6bbbf5246fb4ee8",
+    "sbom_statement": "sha256:7d9f4f2b979791a0db081016be8ca905e48b0e55717d8e4333f65d82af25ae59",
+    "sbom_creators": [
+      "Organization: Anchore, Inc",
+      "Tool: syft-v1.51.0",
+      "Tool: buildkit-v0.34.2"
+    ],
+    "package_delta_from_latest": [
+      {
+        "type": "apk",
+        "package": "libffi",
+        "before": "3.8.2-r0",
+        "after": "3.8.3-r0"
+      },
+      {
+        "type": "apk",
+        "package": "pyc",
+        "before": "3.14.10-r2",
+        "after": "3.14.11-r0"
+      },
+      {
+        "type": "apk",
+        "package": "python3",
+        "before": "3.14.10-r2",
+        "after": "3.14.11-r0"
+      },
+      {
+        "type": "apk",
+        "package": "python3-ndbm",
+        "before": "3.14.10-r3",
+        "after": "3.14.11-r0"
+      },
+      {
+        "type": "apk",
+        "package": "python3-pyc",
+        "before": "3.14.10-r2",
+        "after": "3.14.11-r0"
+      },
+      {
+        "type": "apk",
+        "package": "python3-pycache-pyc0",
+        "before": "3.14.10-r2",
+        "after": "3.14.11-r0"
+      },
+      {
+        "type": "apk",
+        "package": "sqlite-libs",
+        "before": "3.53.4-r0",
+        "after": "3.54.1-r0"
+      },
+      {
+        "type": "apk",
+        "package": "xz-libs",
+        "before": "5.8.4-r0",
+        "after": "5.8.5-r0"
+      }
+    ]
+  },
+  "coreutils-test": {
+    "index": "sha256:127d2ccdb7507581279613d769ed52854d1f9cda62006449b7f4528be26d03a8",
+    "linux_amd64_manifest": "sha256:6de90d4402e6d87037722ee078addb41c113ab1a2c4f378d29d023a6b113fd71",
+    "attestation": "sha256:c95e2af48a0605b8314142eeb6bd665276fc8c818b240b9854eee2fa230f0499",
+    "sbom_statement": "sha256:65095310f02b298659c351311ea251bfd2bd0d0f7896f271dd65849607b0ce58",
+    "sbom_creators": [
+      "Organization: Anchore, Inc",
+      "Tool: syft-v1.51.0",
+      "Tool: buildkit-v0.34.2"
+    ],
+    "package_delta_from_latest": [
+      {
+        "type": "apk",
+        "package": "acl-libs",
+        "before": "2.3.2-r1",
+        "after": null
+      },
+      {
+        "type": "apk",
+        "package": "coreutils",
+        "before": "9.11-r0",
+        "after": null
+      },
+      {
+        "type": "apk",
+        "package": "coreutils-env",
+        "before": "9.11-r0",
+        "after": null
+      },
+      {
+        "type": "apk",
+        "package": "coreutils-fmt",
+        "before": "9.11-r0",
+        "after": null
+      },
+      {
+        "type": "apk",
+        "package": "coreutils-sha512sum",
+        "before": "9.11-r0",
+        "after": null
+      },
+      {
+        "type": "apk",
+        "package": "libattr",
+        "before": "2.5.2-r2",
+        "after": null
+      },
+      {
+        "type": "apk",
+        "package": "libffi",
+        "before": "3.8.2-r0",
+        "after": "3.8.3-r0"
+      },
+      {
+        "type": "apk",
+        "package": "pyc",
+        "before": "3.14.10-r2",
+        "after": "3.14.11-r0"
+      },
+      {
+        "type": "apk",
+        "package": "python3",
+        "before": "3.14.10-r2",
+        "after": "3.14.11-r0"
+      },
+      {
+        "type": "apk",
+        "package": "python3-ndbm",
+        "before": "3.14.10-r3",
+        "after": "3.14.11-r0"
+      },
+      {
+        "type": "apk",
+        "package": "python3-pyc",
+        "before": "3.14.10-r2",
+        "after": "3.14.11-r0"
+      },
+      {
+        "type": "apk",
+        "package": "python3-pycache-pyc0",
+        "before": "3.14.10-r2",
+        "after": "3.14.11-r0"
+      },
+      {
+        "type": "apk",
+        "package": "sqlite-libs",
+        "before": "3.53.4-r0",
+        "after": "3.54.1-r0"
+      },
+      {
+        "type": "apk",
+        "package": "xz-libs",
+        "before": "5.8.4-r0",
+        "after": "5.8.5-r0"
+      }
+    ]
+  }
+}

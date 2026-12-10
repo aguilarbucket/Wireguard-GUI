@@ -1,0 +1,3 @@
+PASS created a synthetic peer on the published version
+PASS retained session, server identity, kernel peer and exact client profile on wireguard-gui@sha256:dd168ef4770aead7ff882b784f193a15635243ff7bd0d7e551c72a24e6b3b2dc
+PASS retained session, server identity, kernel peer and exact client profile on wireguard-gui@sha256:127d2ccdb7507581279613d769ed52854d1f9cda62006449b7f4528be26d03a8
