@@ -1,0 +1,58 @@
+{
+  "@context": "https://openvex.dev/ns/v0.2.0",
+  "@id": "https://github.com/aguilarbucket/Wireguard-GUI/blob/main/docs/scout-audit/2026-12-09/wireguard-gui.vex.json",
+  "author": "WireGuard GUI maintainers",
+  "timestamp": "2026-12-10T01:12:33Z",
+  "version": 1,
+  "statements": [
+    {
+      "vulnerability": {
+        "name": "CVE-2026-107891"
+      },
+      "products": [
+        {
+          "@id": "pkg:docker/alejandroromeroa/wireguard-gui@sha256:8b29b40fa061eb285941a63a6c35dc9c18981527d5b5825f9267bb8a58f746de"
+        }
+      ],
+      "status": "fixed",
+      "status_notes": "El SecDB de Alpine v3.24 confirma la corrección en musl 1.2.6-r3, presente en el SBOM de esta imagen."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-96512"
+      },
+      "products": [
+        {
+          "@id": "pkg:docker/alejandroromeroa/wireguard-gui@sha256:8b29b40fa061eb285941a63a6c35dc9c18981527d5b5825f9267bb8a58f746de"
+        }
+      ],
+      "status": "fixed",
+      "status_notes": "El SecDB de Alpine v3.24 confirma la corrección en sudo 1.9.17_p2-r2, presente en el SBOM de esta imagen."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-140044"
+      },
+      "products": [
+        {
+          "@id": "pkg:docker/alejandroromeroa/wireguard-gui@sha256:8b29b40fa061eb285941a63a6c35dc9c18981527d5b5825f9267bb8a58f746de"
+        }
+      ],
+      "status": "fixed",
+      "status_notes": "El SecDB de Alpine v3.24 confirma la corrección en BusyBox 1.37.0-r32, presente en el SBOM. El servicio OpenRC del aviso está ausente."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-119586"
+      },
+      "products": [
+        {
+          "@id": "pkg:docker/alejandroromeroa/wireguard-gui@sha256:8b29b40fa061eb285941a63a6c35dc9c18981527d5b5825f9267bb8a58f746de"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "SQLite limita el aviso a .recover de la CLI sqlite3, ausente de la imagen. Se usa sqlite-libs mediante Python."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+Name:      docker.io/alejandroromeroa/wireguard-gui:latest
+MediaType: application/vnd.oci.image.index.v1+json
+Digest:    sha256:dd168ef4770aead7ff882b784f193a15635243ff7bd0d7e551c72a24e6b3b2dc
+
+Manifests:
+  Name:        docker.io/alejandroromeroa/wireguard-gui:latest@sha256:8b29b40fa061eb285941a63a6c35dc9c18981527d5b5825f9267bb8a58f746de
+  MediaType:   application/vnd.oci.image.manifest.v1+json
+  Platform:    linux/amd64
+
+  Name:        docker.io/alejandroromeroa/wireguard-gui:latest@sha256:f9c8bcd718e65331e7dd26a3c1e7da1ff9b98db84a5ff61fe6bbbf5246fb4ee8
+  MediaType:   application/vnd.oci.image.manifest.v1+json
+  Platform:    unknown/unknown
+  Annotations:
+    vnd.docker.reference.digest: sha256:8b29b40fa061eb285941a63a6c35dc9c18981527d5b5825f9267bb8a58f746de
+    vnd.docker.reference.type:   attestation-manifest

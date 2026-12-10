@@ -2,7 +2,7 @@
 
 ## Estado de la imagen publicada
 
-`latest` y `beta` apuntan a `sha256:25b0a19567e35cfac2e83ed98b5815b2f6cb2d3b75d46856150794fe42ff3845` en Linux amd64. Consulte el [informe de auditoría](docs/scout-audit/2026-12-03.md) y el [OpenVEX del digest](docs/scout-audit/wireguard-gui-2026-12-03.vex.json).
+`latest` y `0.2.0-security.20261209` apuntan al índice `sha256:dd168ef4770aead7ff882b784f193a15635243ff7bd0d7e551c72a24e6b3b2dc` para Linux amd64. `beta` conserva el índice anterior, `sha256:25b0a19567e35cfac2e83ed98b5815b2f6cb2d3b75d46856150794fe42ff3845`. Consulte el [informe de auditoría](docs/scout-audit/2026-12-09/INFORME.md) y el [OpenVEX del manifiesto publicado](docs/scout-audit/2026-12-09/wireguard-gui.vex.json).
 
 Para instalaciones nuevas use `latest`. Para despliegues críticos fije un digest validado.
 

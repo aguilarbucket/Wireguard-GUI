@@ -2,34 +2,32 @@
 
 Interfaz web ligera para administrar un servidor WireGuard sobre la imagen de [LinuxServer.io](https://github.com/linuxserver/docker-wireguard), con una experiencia inspirada en [wg-easy](https://github.com/wg-easy/wg-easy).
 
-> **Actualización de seguridad: `0.2.0+security.20261203` · Linux amd64.** Los canales `latest` y `beta` comparten el mismo índice OCI. Use `latest` para nuevas instalaciones.
+> **Actualización de seguridad `0.2.0+security.20261209` · Linux amd64.** `latest` y `0.2.0-security.20261209` apuntan al mismo índice OCI. `beta` conserva la versión anterior para reversión.
 
-### Estado de seguridad — 2026-12-03
+### Estado de seguridad al 9 de diciembre de 2026
 
-La imagen incorpora una base LinuxServer actualizada sobre Alpine Linux 3.24, con OpenSSL (`libssl3` y `libcrypto3`) **3.5.10-r0**, Expat **2.11.0-r0** y BusyBox/`ssl_client` **1.37.0-r32**.
+La reconstrucción sobre LinuxServer y Alpine 3.24 actualiza Python a **3.14.11-r0**, SQLite a **3.54.1-r0** y XZ a **5.8.5-r0**. OpenSSL se mantiene en **3.5.10-r0**.
 
-| Docker Scout 1.28.0 | Imagen anterior | Imagen actual |
+| Docker Scout 1.28.0 | Versión anterior | Nuevo `latest` |
 | --- | ---: | ---: |
 | Críticas | 0 | 0 |
-| Altas | 13 | 4 |
+| Altas | 5 | 4 |
 | Medias | 7 | 2 |
-| Bajas | 1 | 1 |
-| Sin severidad | 1 | 0 |
-| **Total** | **22** | **7** |
-| Paquetes del SBOM de ejecución | 108 | 109 |
+| Bajas | 2 | 1 |
+| **Total** | **14** | **7** |
+| Paquetes del SBOM de ejecución | 109 | 109 |
 
-**Reducción del 68,2 % de hallazgos** frente al escaneo de la imagen anterior realizado para esta actualización. Los resultados corresponden al SBOM de ejecución, no a todas las capas distribuidas, y no constituyen una garantía de ausencia de vulnerabilidades.
+La actualización de Python elimina **7 CVE** del SBOM de ejecución según Scout. Alpine registra otros **10 CVE corregidos** al actualizar SQLite, fuera del conteo de referencia de Scout.
 
-De los siete hallazgos residuales, el [OpenVEX](https://github.com/aguilarbucket/Wireguard-GUI/blob/main/docs/scout-audit/wireguard-gui-2026-12-03.vex.json) documenta tres correcciones ya presentes (musl, sudo y BusyBox) y un aviso no aplicable (la CLI de SQLite está ausente). Los tres hallazgos de Coreutils siguen pendientes de revisión en Alpine estable. La tabla conserva los siete hallazgos originales de Scout sin excluirlos por VEX.
+De las siete alertas restantes, tres corresponden a correcciones que Alpine ya aplicó en musl, sudo y BusyBox. Una alerta corresponde a la CLI de SQLite, ausente de la imagen. Las tres alertas de Coreutils siguen bajo seguimiento en Alpine estable. La tabla muestra el resultado completo de Scout. [OpenVEX del manifiesto publicado](https://github.com/aguilarbucket/Wireguard-GUI/blob/main/docs/scout-audit/2026-12-09/wireguard-gui.vex.json).
 
 ### Trazabilidad y validación
 
-- Índice OCI publicado: `sha256:25b0a19567e35cfac2e83ed98b5815b2f6cb2d3b75d46856150794fe42ff3845`, con SBOM y procedencia SLSA.
-- Compilación: [`d3280a0`](https://github.com/aguilarbucket/Wireguard-GUI/commit/d3280a0664c6c1b2e6e76a528a19fe0effcb4f92).
-- Validación documentada: 20 pruebas de Python, validación de Compose y regresión de GUI, API, handshake WireGuard entre contenedores y persistencia tras reinicio con el digest publicado.
-- Alcance: Docker Desktop, Linux amd64. La navegación móvil mediante full tunnel no se volvió a validar en esta regresión.
+- Índice OCI publicado `sha256:dd168ef4770aead7ff882b784f193a15635243ff7bd0d7e551c72a24e6b3b2dc`, con SBOM y procedencia.
+- La regresión en Docker Desktop validó GUI, API, handshake y tráfico WireGuard entre contenedores, persistencia tras reinicio y migración de un volumen de prueba con un peer previo.
+- Para reversión, `beta` apunta al índice anterior `sha256:25b0a19567e35cfac2e83ed98b5815b2f6cb2d3b75d46856150794fe42ff3845`.
 
-El [informe de auditoría y evidencias](https://github.com/aguilarbucket/Wireguard-GUI/blob/main/docs/scout-audit/2026-12-03.md) incluye los detalles técnicos, el manifiesto de plataforma y el digest anterior para reversión. Para despliegues críticos, fije un digest validado en lugar de depender de una etiqueta móvil.
+Para despliegues críticos, fije un digest validado. El informe incluye los escaneos, los resultados de regresión y los digests de publicación y reversión. [Informe de auditoría y evidencias](https://github.com/aguilarbucket/Wireguard-GUI/blob/main/docs/scout-audit/2026-12-09/INFORME.md).
 
 ## Inicio rápido
 
@@ -83,7 +81,7 @@ services:
 ### `.env`
 
 ```dotenv
-# Canal recomendado. beta se usa para validar futuras actualizaciones.
+# Canal recomendado. beta conserva la versión anterior.
 IMAGE_TAG=latest
 
 # Obligatorio: use una frase única de al menos 12 caracteres; se recomiendan 16 o más.
@@ -126,7 +124,7 @@ TRUSTED_PROXY_COUNT=0
 
 | Variable | Qué debe colocar | Errores frecuentes |
 | --- | --- | --- |
-| `IMAGE_TAG` | `latest` normalmente. Use `beta` para validar futuras actualizaciones. | Suponer que una etiqueta móvil fija un digest. |
+| `IMAGE_TAG` | `latest` normalmente. Use `0.2.0-security.20261209` para esta publicación o `beta` para la anterior. | Suponer que una etiqueta móvil fija un digest. |
 | `ADMIN_PASSWORD` | Contraseña única de 12+ caracteres. | Dejar el placeholder. Cambiarla en `.env` después del primer arranque no reemplaza la almacenada en `./config`. |
 | `SERVER_ENDPOINT` | IP pública o DNS como `vpn.example.com`. | Agregar `https://`, una ruta o `:51820`. El puerto se configura aparte. |
 | `SERVER_PORT` | Puerto UDP externo e interno, normalmente `51820`. | Abrir sólo TCP o usar un puerto diferente en el router y el cliente. |
@@ -200,7 +198,7 @@ No reutilice un peer en varios dispositivos. Deshabilite o elimine inmediatament
 
 ## Actualizar y respaldar
 
-Fije un digest validado en producción. `latest` y `beta` son etiquetas móviles y actualmente apuntan al mismo índice; cambiar a `beta` no revierte esta actualización. Antes de actualizar, respalde `./config` de forma cifrada:
+Fije un digest validado en producción. Para volver a la versión anterior use el digest registrado en el informe. `beta` también apunta a ese índice al momento de publicar. Antes de actualizar, respalde `./config` de forma cifrada.
 
 ```bash
 docker compose stop wireguard-gui
@@ -220,8 +218,8 @@ docker compose up -d --no-build
 - La administración se publica sólo en `127.0.0.1` por defecto.
 - El contenedor utiliza `NET_ADMIN`, pero no requiere `privileged`, `SYS_ADMIN` ni el socket Docker.
 - `.env`, `./config`, claves y perfiles de clientes no forman parte de la imagen.
-- [Auditoría, mitigaciones y evidencia](https://github.com/aguilarbucket/Wireguard-GUI/blob/main/docs/scout-audit/2026-12-03.md).
-- [OpenVEX del manifiesto Linux amd64](https://github.com/aguilarbucket/Wireguard-GUI/blob/main/docs/scout-audit/wireguard-gui-2026-12-03.vex.json).
+- [Auditoría, mitigaciones y evidencia](https://github.com/aguilarbucket/Wireguard-GUI/blob/main/docs/scout-audit/2026-12-09/INFORME.md).
+- [OpenVEX del manifiesto Linux amd64](https://github.com/aguilarbucket/Wireguard-GUI/blob/main/docs/scout-audit/2026-12-09/wireguard-gui.vex.json).
 - Código, documentación completa y reporte técnico: [github.com/aguilarbucket/Wireguard-GUI](https://github.com/aguilarbucket/Wireguard-GUI).
 - Base técnica: [LinuxServer/docker-wireguard](https://github.com/linuxserver/docker-wireguard).
 - Referencia funcional y de experiencia: [wg-easy](https://github.com/wg-easy/wg-easy).

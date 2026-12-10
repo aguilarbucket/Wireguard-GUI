@@ -1,13 +1,21 @@
 # Revisión de WireGuard GUI del 9 de diciembre de 2026
 
-Docker Scout 1.28.0 identificó **14 CVE** en el digest público para Linux amd64. La reconstrucción con los paquetes vigentes de Alpine v3.24 redujo el conteo a **7**. La variante que además retiró Coreutils lo redujo a **4**. Ninguna candidata introdujo CVE nuevos en Scout.
+Docker Scout 1.28.0 identificó **14 CVE** en el digest anterior para Linux amd64. La reconstrucción con los paquetes vigentes de Alpine v3.24 redujo el conteo a **7**. La variante que además retiró Coreutils lo redujo a **4**. Ninguna candidata introdujo CVE nuevos en Scout.
+
+## Publicación y reversión
+
+`latest` y `0.2.0-security.20261209` apuntan al índice OCI `sha256:dd168ef4770aead7ff882b784f193a15635243ff7bd0d7e551c72a24e6b3b2dc`. La promoción reutilizó el índice probado y su atestación. Scout leyó el SBOM remoto y confirmó los mismos siete hallazgos. La imagen descargada de Docker Hub volvió a superar las pruebas de GUI, API, túnel WireGuard y persistencia tras reinicio.
+
+`beta` conserva el índice anterior `sha256:25b0a19567e35cfac2e83ed98b5815b2f6cb2d3b75d46856150794fe42ff3845` para reversión. La variante sin Coreutils permanece como prueba de compatibilidad local.
+
+[Etiquetas en Docker Hub](https://hub.docker.com/r/alejandroromeroa/wireguard-gui/tags) · [Manifiesto publicado](release-manifest.txt) · [Scout del digest publicado](release.sarif.json) · [Regresión de la imagen publicada](release-regression.txt) · [OpenVEX del manifiesto amd64](wireguard-gui.vex.json).
 
 ## Imágenes comparadas
 
 | Imagen | Índice OCI | CVE en Scout | Críticas / altas / medias / bajas |
 | --- | --- | ---: | --- |
-| `alejandroromeroa/wireguard-gui:latest` · `0.2.0+security.20261203` | `sha256:25b0a19567e35cfac2e83ed98b5815b2f6cb2d3b75d46856150794fe42ff3845` | 14 | 0 / 5 / 7 / 2 |
-| `wireguard-gui:0.2.0-security.20261209` | `sha256:dd168ef4770aead7ff882b784f193a15635243ff7bd0d7e551c72a24e6b3b2dc` | 7 | 0 / 4 / 2 / 1 |
+| `0.2.0+security.20261203` · `latest` antes de la promoción | `sha256:25b0a19567e35cfac2e83ed98b5815b2f6cb2d3b75d46856150794fe42ff3845` | 14 | 0 / 5 / 7 / 2 |
+| `0.2.0-security.20261209` · `latest` actual | `sha256:dd168ef4770aead7ff882b784f193a15635243ff7bd0d7e551c72a24e6b3b2dc` | 7 | 0 / 4 / 2 / 1 |
 | `wireguard-gui:0.2.0-security.20261209-coreutils-test` | `sha256:127d2ccdb7507581279613d769ed52854d1f9cda62006449b7f4528be26d03a8` | 4 | 0 / 4 / 0 / 0 |
 
 Scout consultó el digest del registro y se volvió a ejecutar sobre los tres SBOM atestados de la etapa final. El análisis repetido de la referencia dio los mismos 14 CVE. Para cada candidata se verificó que el sujeto de la atestación coincidía con su manifiesto amd64. La comparación se hizo sin filtros de severidad ni exclusiones VEX.
@@ -36,7 +44,7 @@ La reconstrucción parte del commit `83374648fba0d1922ee68443b680af7bb50919fe`, 
 | CVE-2026-140044 | ssl_client / BusyBox `1.37.0-r32` | Alpine registra el parche en la revisión instalada. El servicio `busybox-extras-openrc` del aviso está ausente. |
 | CVE-2026-119586 | sqlite-libs `3.54.1-r0` | Corresponde al comando `.recover` de la CLI, que está ausente. La GUI usa la biblioteca por medio de Python. |
 
-[Alpine SecDB main](https://secdb.alpinelinux.org/v3.24/main.json) · [Alpine SecDB community](https://secdb.alpinelinux.org/v3.24/community.json) · [Aviso de SQLite](https://www.sqlite.org/cves.html) · [OpenVEX del digest público de diciembre](../wireguard-gui-2026-12-03.vex.json).
+[Alpine SecDB main](https://secdb.alpinelinux.org/v3.24/main.json) · [Alpine SecDB community](https://secdb.alpinelinux.org/v3.24/community.json) · [Aviso de SQLite](https://www.sqlite.org/cves.html) · [OpenVEX del manifiesto publicado](wireguard-gui.vex.json).
 
 ## Pruebas y recomendación
 
@@ -44,4 +52,4 @@ Las tres imágenes superaron los flujos de GUI y API, validación de sesión y C
 
 También se reemplazó la imagen de un servidor sintético con un peer preexistente, primero por la candidata y después por la variante, reutilizando el mismo volumen. Se conservaron la sesión, la identidad del servidor, el peer en el kernel y el contenido exacto de su perfil. [Prueba de actualización](upgrade-regression.txt).
 
-La candidata de Alpine es la de menor cambio para la próxima promoción. La variante sin Coreutils ofrece una mejora adicional comprobada para el flujo normal del proyecto. Su cobertura se limita a la configuración probada y deja por validar los Docker Mods y los hooks personalizados de LinuxServer.
+La publicación usa la reconstrucción de Alpine, que conserva Coreutils. La variante sin Coreutils ofrece una mejora adicional comprobada para el flujo normal del proyecto. Su cobertura se limita a la configuración probada y deja por validar los Docker Mods y los hooks personalizados de LinuxServer.

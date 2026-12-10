@@ -2,7 +2,7 @@
 
 **18 de noviembre de 2026 · Fases 0, 1 y 2 · Linux amd64**
 
-La [revisión del 3 de diciembre](2026-12-03.md) documenta los canales vigentes y las correcciones posteriores.
+La [revisión del 9 de diciembre](2026-12-09/INFORME.md) documenta los canales vigentes y las correcciones posteriores.
 
 El nuevo `latest` reduce de **12 a 11** los CVE que Scout identifica en el sistema de archivos final. Retirar `net-tools` elimina **CVE-2025-46836** del entorno de ejecución. Alpine confirma que dos alertas altas de Scout ya estaban corregidas en ambas versiones. Una tercera alerta alta corresponde al cliente de línea de comandos de SQLite, ausente de ambas imágenes. Quedan ocho hallazgos del inventario de Scout por seguimiento en los componentes de Coreutils y OpenSSL.
 
