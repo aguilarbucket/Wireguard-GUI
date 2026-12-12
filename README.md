@@ -214,7 +214,7 @@ Rutas habituales:
 
 - **Full tunnel IPv4:** `0.0.0.0/0`. Todo el tráfico IPv4 del cliente sale por la VPN.
 - **Sólo VPN:** `10.13.13.0/24`. El cliente alcanza únicamente la subred WireGuard.
-- **Split tunnel hacia VPN y LAN:** `10.13.13.0/24, 192.168.1.0/24`. Sustituya la LAN y verifique que no se solape con la red desde la que se conecta el cliente.
+- **Split tunnel hacia VPN y LAN:** `10.13.13.0/24, <LAN_CIDR>`. Reemplace `<LAN_CIDR>` por la subred de destino en notación CIDR y verifique que no se solape con la red desde la que se conecta el cliente.
 
 El servidor asigna automáticamente una dirección `/32` libre dentro de `VPN_SUBNET`. Deshabilitar un peer lo retira de la configuración activa conservando sus datos; eliminarlo revoca y borra definitivamente su configuración. Las claves y códigos QR son credenciales: no los envíe por canales inseguros ni los conserve en repositorios.
 
