@@ -4,7 +4,7 @@ Interfaz web ligera y autocontenida para administrar un servidor WireGuard sobre
 
 > Estado: candidata técnica. La construcción, el arranque, la interfaz `wg0` y una conexión externa desde un cliente iOS sobre red móvil fueron verificados en Docker Desktop/WSL2. Valide igualmente el comportamiento en su propio router, proveedor de Internet y sistema operativo antes de usarlo en producción.
 
-> `latest` y `0.2.0-security.20261209` contienen la actualización de seguridad del 9 de diciembre de 2026 para Linux amd64. `beta` conserva la versión anterior. Consulte el [informe de seguridad](docs/scout-audit/2026-12-09/INFORME.md).
+> `latest` y `0.2.0-security.20261209` contienen la actualización de seguridad del 9 de diciembre de 2026 para Linux amd64. `beta` conserva la versión anterior. La [validación del 11 de diciembre](docs/scout-audit/2026-12-11/INFORME.md) confirmó el mismo digest y recomendó mantener la imagen publicada.
 
 ## Arquitectura
 
