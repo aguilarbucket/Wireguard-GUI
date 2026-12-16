@@ -6,9 +6,11 @@ Interfaz web ligera para administrar un servidor WireGuard sobre la imagen de [L
 
 `latest`, `beta` y `0.2.0-ls133-rc.20261216` apuntan al mismo índice OCI para Linux amd64. La versión usa LinuxServer WireGuard **ls133** y Alpine **3.24.4**. Para volver a la imagen del 9 de diciembre, use `0.2.0-security.20261209`.
 
-Docker Scout registra 21 CVE en 109 paquetes inventariados, tanto antes como después de la actualización. Hay 0 críticas, 4 altas, 2 medias, 1 baja y 14 sin severidad asignada. Alpine 3.24 confirma los parches de las cuatro altas. Esta compilación incorpora dos correcciones de BusyBox y una de SQLite. Quedan en seguimiento 12 avisos de libcurl y 3 de Coreutils.
+Docker Scout registra 21 CVE en 109 paquetes inventariados, tanto antes como después de la actualización. Hay 0 críticas, 4 altas, 2 medias, 1 baja y 14 sin severidad asignada. Alpine 3.24 confirma los parches de las cuatro altas. Esta compilación incorpora dos correcciones de BusyBox y una de SQLite. Scout atribuye 12 avisos a libcurl y 3 a Coreutils.
 
 El índice publicado es `sha256:d14cd83350735088d84f23160c4e26c1bf609ec6229b9c6d57fecbe647489f98`. La regresión verificó GUI, API, handshake WireGuard, tráfico por el túnel y migración de un cliente de prueba con su perfil intacto. [Informe, inventario y resultados](https://github.com/aguilarbucket/Wireguard-GUI/blob/main/docs/scout-audit/2026-12-16/INFORME.md).
+
+**Evaluación de CVE del 16 de diciembre.** Scout cuenta 21 alertas. Alpine 3.24 ya corrige seis. CVE-2026-111484 queda fuera del alcance de este digest: el curl de Alpine Linux usa OpenSSL sin Apple SecTrust, condición necesaria según el [aviso de curl](https://curl.se/docs/CVE-2026-111484.html). Quedan 14 alertas en seguimiento (11 de curl y 3 de Coreutils). Evidencia comunicada a Docker Scout: [musl](https://github.com/docker/scout-cli/issues/248#issuecomment-7571701529), [sudo y BusyBox](https://github.com/docker/scout-cli/issues/266#issuecomment-7571782566) y [SQLite](https://github.com/docker/scout-cli/issues/267#issuecomment-7571781166). Los tres issues siguen abiertos al verificar esta publicación.
 
 ## Inicio rápido
 

@@ -6,6 +6,8 @@ Interfaz web ligera y autocontenida para administrar un servidor WireGuard sobre
 
 > **Publicación del 16 de diciembre de 2026.** `latest`, `beta` y `0.2.0-ls133-rc.20261216` apuntan al mismo índice OCI para Linux amd64. La versión usa LinuxServer WireGuard **ls133** y Alpine **3.24.4**. Para volver a la imagen del 9 de diciembre, use `0.2.0-security.20261209`. [Informe y pruebas](docs/scout-audit/2026-12-16/INFORME.md).
 
+**Evaluación de CVE del 16 de diciembre.** Scout cuenta 21 alertas. Alpine 3.24 ya corrige seis. CVE-2026-111484 queda fuera del alcance de este digest: el curl de Alpine Linux usa OpenSSL sin Apple SecTrust, condición necesaria según el [aviso de curl](https://curl.se/docs/CVE-2026-111484.html). Quedan 14 alertas en seguimiento (11 de curl y 3 de Coreutils). Evidencia comunicada a Docker Scout: [musl](https://github.com/docker/scout-cli/issues/248#issuecomment-7571701529), [sudo y BusyBox](https://github.com/docker/scout-cli/issues/266#issuecomment-7571782566) y [SQLite](https://github.com/docker/scout-cli/issues/267#issuecomment-7571781166). Los tres issues siguen abiertos al verificar esta publicación.
+
 ## Arquitectura
 
 - `lscr.io/linuxserver/wireguard` proporciona WireGuard, `wg-quick`, iptables y s6-overlay.

@@ -12,6 +12,8 @@
 
 La etiqueta oficial `lscr.io/linuxserver/wireguard:latest` coincidía con ls133 al verificarla. El Dockerfile fija ese índice y usa exclusivamente los repositorios HTTPS main y community de v3.24. [Release de LinuxServer](https://github.com/linuxserver/docker-wireguard/releases/tag/1.0.20260223-r0-ls133) · [Metadatos de compilación](build.json).
 
+**Evaluación de CVE del 16 de diciembre.** Scout cuenta 21 alertas. Alpine 3.24 ya corrige seis. CVE-2026-111484 queda fuera del alcance de este digest: el curl de Alpine Linux usa OpenSSL sin Apple SecTrust, condición necesaria según el [aviso de curl](https://curl.se/docs/CVE-2026-111484.html). Quedan 14 alertas en seguimiento (11 de curl y 3 de Coreutils). Evidencia comunicada a Docker Scout: [musl](https://github.com/docker/scout-cli/issues/248#issuecomment-7571701529), [sudo y BusyBox](https://github.com/docker/scout-cli/issues/266#issuecomment-7571782566) y [SQLite](https://github.com/docker/scout-cli/issues/267#issuecomment-7571781166). Los tres issues siguen abiertos al verificar esta publicación.
+
 ## Cambios y riesgo residual
 
 Scout 1.28.0 analizó los SBOM de ejecución sin exclusiones VEX. El análisis del índice publicado recuperó la procedencia y el SBOM atestados. Ambos inventarios contienen 109 paquetes y los mismos 21 identificadores en seis paquetes.
@@ -33,7 +35,7 @@ Scout 1.28.0 analizó los SBOM de ejecución sin exclusiones VEX. El análisis d
 | CVE-2026-56392 | Coreutils · baja | 9.11-r0, pendiente. Se conserva Coreutils por compatibilidad con hooks y Docker Mods. |
 | CVE-2026-111480, CVE-2026-111481, CVE-2026-111484, CVE-2026-111878, CVE-2026-111950, CVE-2026-111951, CVE-2026-111952, CVE-2026-111954, CVE-2026-124333, CVE-2026-124334, CVE-2026-125700, CVE-2026-125701 | libcurl · sin severidad | 8.23.0-r0, última disponible en v3.24 al verificar. Scout indica 8.24.0-r0. El init de LinuxServer usa curl para detectar el endpoint en configuración automática. |
 
-Las cuatro altas y dos alertas sin severidad persisten en Scout pese a los backports documentados. El aumento de BusyBox y SQLite incorpora tres correcciones respecto del digest anterior. apk-tools y libapk también pasan de 3.0.11-r0 a 3.0.12-r0. Para las 15 alertas pendientes, volver a comprobar los índices x86_64 y reconstruir cuando v3.24 publique correcciones o WireGuard adopte otra base estable. Los datos de los proveedores pueden cambiar entre escaneos. [Alpine SecDB main](https://secdb.alpinelinux.org/v3.24/main.json) · [Alpine SecDB community](https://secdb.alpinelinux.org/v3.24/community.json) · [Inventario instalado](runtime.txt).
+Las cuatro altas y dos alertas sin severidad persisten en Scout pese a los backports documentados. El aumento de BusyBox y SQLite incorpora tres correcciones respecto del digest anterior. apk-tools y libapk también pasan de 3.0.11-r0 a 3.0.12-r0. Para las 14 alertas pendientes, volver a comprobar los índices x86_64 y reconstruir cuando v3.24 publique correcciones o WireGuard adopte otra base estable. Los datos de los proveedores pueden cambiar entre escaneos. [Alpine SecDB main](https://secdb.alpinelinux.org/v3.24/main.json) · [Alpine SecDB community](https://secdb.alpinelinux.org/v3.24/community.json) · [Inventario instalado](runtime.txt).
 
 ## Verificación y reversión
 
