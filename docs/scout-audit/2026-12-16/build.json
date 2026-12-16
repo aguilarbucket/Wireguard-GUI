@@ -1,0 +1,77 @@
+{
+  "buildx.build.provenance": {
+    "builder": {
+      "id": ""
+    },
+    "buildType": "https://mobyproject.org/buildkit@v1",
+    "materials": [
+      {
+        "uri": "pkg:docker/docker/buildkit-syft-scanner?digest=sha256:873a7458c3c8ac8e32c7b796c10e1600b07b963d2aa000a72a2d97aaaa2d6315\u0026platform=linux%2Famd64",
+        "digest": {
+          "sha256": "873a7458c3c8ac8e32c7b796c10e1600b07b963d2aa000a72a2d97aaaa2d6315"
+        }
+      },
+      {
+        "uri": "pkg:docker/lscr.io/linuxserver/wireguard?digest=sha256:cec2e8d6ea0502079f8f175e5bfe07f4d89511cd036a3536fe2a5e3d117df4cb\u0026platform=linux%2Famd64",
+        "digest": {
+          "sha256": "cec2e8d6ea0502079f8f175e5bfe07f4d89511cd036a3536fe2a5e3d117df4cb"
+        }
+      }
+    ],
+    "invocation": {
+      "configSource": {
+        "entryPoint": "Dockerfile"
+      },
+      "parameters": {
+        "frontend": "dockerfile.v0",
+        "args": {
+          "build-arg:BUILD_DATE": "2026-12-16T21:17:13Z",
+          "build-arg:VCS_REF": "ac4e1e64f87e2821924361b5d3c6ec5b6c2ebfd5",
+          "build-arg:VERSION": "0.2.0-ls133-rc.20261216",
+          "no-cache": ""
+        },
+        "locals": [
+          {
+            "name": "context"
+          },
+          {
+            "name": "dockerfile"
+          }
+        ],
+        "root": {
+          "configSource": {
+            "path": "Dockerfile"
+          },
+          "request": {
+            "args": {
+              "build-arg:BUILD_DATE": "2026-12-16T21:17:13Z",
+              "build-arg:VCS_REF": "ac4e1e64f87e2821924361b5d3c6ec5b6c2ebfd5",
+              "build-arg:VERSION": "0.2.0-ls133-rc.20261216",
+              "no-cache": "",
+              "vcs:localdir:context": ".",
+              "vcs:localdir:dockerfile": ".",
+              "vcs:revision": "ac4e1e64f87e2821924361b5d3c6ec5b6c2ebfd5",
+              "vcs:source": "https://github.com/aguilarbucket/Wireguard-GUI.git"
+            }
+          }
+        },
+        "compatibilityVersion": 30
+      },
+      "environment": {
+        "dockerfileVersion": "1.29.0",
+        "platform": "linux/amd64"
+      }
+    }
+  },
+  "buildx.build.ref": "desktop-linux/desktop-linux/tt4iwcoucik6km52p8l257adi",
+  "containerimage.descriptor": {
+    "mediaType": "application/vnd.oci.image.index.v1+json",
+    "digest": "sha256:d14cd83350735088d84f23160c4e26c1bf609ec6229b9c6d57fecbe647489f98",
+    "size": 857,
+    "annotations": {
+      "org.opencontainers.image.created": "2026-12-16T21:17:45Z"
+    }
+  },
+  "containerimage.digest": "sha256:d14cd83350735088d84f23160c4e26c1bf609ec6229b9c6d57fecbe647489f98",
+  "image.name": "docker.io/alejandroromeroa/wireguard-gui:0.2.0-ls133-rc.20261216"
+}

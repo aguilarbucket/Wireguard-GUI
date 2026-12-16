@@ -2,9 +2,9 @@
 
 ## Estado de la imagen publicada
 
-`latest` y `0.2.0-security.20261209` apuntan al índice `sha256:dd168ef4770aead7ff882b784f193a15635243ff7bd0d7e551c72a24e6b3b2dc` para Linux amd64. `beta` conserva el índice anterior, `sha256:25b0a19567e35cfac2e83ed98b5815b2f6cb2d3b75d46856150794fe42ff3845`. Consulte el [informe de auditoría](docs/scout-audit/2026-12-09/INFORME.md) y el [OpenVEX del manifiesto publicado](docs/scout-audit/2026-12-09/wireguard-gui.vex.json).
+`latest`, `beta` y `0.2.0-ls133-rc.20261216` apuntan al mismo índice OCI para Linux amd64. La versión usa LinuxServer WireGuard **ls133** y Alpine **3.24.4**. Para volver a la imagen del 9 de diciembre, use `0.2.0-security.20261209`.
 
-La [validación del 11 de diciembre de 2026](docs/scout-audit/2026-12-11/INFORME.md) registró 0 alertas críticas y 3 altas en Scout. Alpine 3.24 confirma que las revisiones instaladas ya corrigen las tres altas. Los tres avisos de Coreutils siguen en seguimiento.
+Docker Scout registra 21 CVE en 109 paquetes inventariados, tanto antes como después de la actualización. Hay 0 críticas, 4 altas, 2 medias, 1 baja y 14 sin severidad asignada. Alpine 3.24 confirma los parches de las cuatro altas. Esta compilación incorpora dos correcciones de BusyBox y una de SQLite. Quedan en seguimiento 12 avisos de libcurl y 3 de Coreutils. [Auditoría del manifiesto publicado](docs/scout-audit/2026-12-16/INFORME.md).
 
 Para instalaciones nuevas use `latest`. Para despliegues críticos fije un digest validado.
 

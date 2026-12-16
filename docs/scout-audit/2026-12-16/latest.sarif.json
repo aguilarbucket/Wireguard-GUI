@@ -1,0 +1,1175 @@
+{
+  "version": "2.1.0",
+  "$schema": "https://raw.githubusercontent.com/oasis-tcs/sarif-spec/main/sarif-2.1/schema/sarif-schema-2.1.0.json",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "fullName": "Docker Scout",
+          "informationUri": "https://docker.com/products/docker-scout",
+          "name": "docker scout",
+          "rules": [
+            {
+              "id": "CVE-2026-111480",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-111480"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-111480?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C8.24.0-r0",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                                 |\n|Package         pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=alpine-3.24.4&upstream=curl  |\n|Affected range  <8.24.0-r0                                                                       |\n|Fixed version   8.24.0-r0                                                                        |\n"
+              },
+              "properties": {
+                "affected_version": "<8.24.0-r0",
+                "cvssV3_severity": "UNSPECIFIED",
+                "fixed_version": "8.24.0-r0",
+                "purls": [
+                  "pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=alpine-3.24.4&upstream=curl"
+                ],
+                "security-severity": "3.1",
+                "tags": [
+                  "UNSPECIFIED"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-111481",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-111481"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-111481?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C8.24.0-r0",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                                 |\n|Package         pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=alpine-3.24.4&upstream=curl  |\n|Affected range  <8.24.0-r0                                                                       |\n|Fixed version   8.24.0-r0                                                                        |\n"
+              },
+              "properties": {
+                "affected_version": "<8.24.0-r0",
+                "cvssV3_severity": "UNSPECIFIED",
+                "fixed_version": "8.24.0-r0",
+                "purls": [
+                  "pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=alpine-3.24.4&upstream=curl"
+                ],
+                "security-severity": "3.1",
+                "tags": [
+                  "UNSPECIFIED"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-111484",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-111484"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-111484?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C8.24.0-r0",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                                 |\n|Package         pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=alpine-3.24.4&upstream=curl  |\n|Affected range  <8.24.0-r0                                                                       |\n|Fixed version   8.24.0-r0                                                                        |\n"
+              },
+              "properties": {
+                "affected_version": "<8.24.0-r0",
+                "cvssV3_severity": "UNSPECIFIED",
+                "fixed_version": "8.24.0-r0",
+                "purls": [
+                  "pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=alpine-3.24.4&upstream=curl"
+                ],
+                "security-severity": "3.1",
+                "tags": [
+                  "UNSPECIFIED"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-111878",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-111878"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-111878?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C8.24.0-r0",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                                 |\n|Package         pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=alpine-3.24.4&upstream=curl  |\n|Affected range  <8.24.0-r0                                                                       |\n|Fixed version   8.24.0-r0                                                                        |\n"
+              },
+              "properties": {
+                "affected_version": "<8.24.0-r0",
+                "cvssV3_severity": "UNSPECIFIED",
+                "fixed_version": "8.24.0-r0",
+                "purls": [
+                  "pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=alpine-3.24.4&upstream=curl"
+                ],
+                "security-severity": "3.1",
+                "tags": [
+                  "UNSPECIFIED"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-111950",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-111950"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-111950?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C8.24.0-r0",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                                 |\n|Package         pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=alpine-3.24.4&upstream=curl  |\n|Affected range  <8.24.0-r0                                                                       |\n|Fixed version   8.24.0-r0                                                                        |\n"
+              },
+              "properties": {
+                "affected_version": "<8.24.0-r0",
+                "cvssV3_severity": "UNSPECIFIED",
+                "fixed_version": "8.24.0-r0",
+                "purls": [
+                  "pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=alpine-3.24.4&upstream=curl"
+                ],
+                "security-severity": "3.1",
+                "tags": [
+                  "UNSPECIFIED"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-111951",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-111951"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-111951?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C8.24.0-r0",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                                 |\n|Package         pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=alpine-3.24.4&upstream=curl  |\n|Affected range  <8.24.0-r0                                                                       |\n|Fixed version   8.24.0-r0                                                                        |\n"
+              },
+              "properties": {
+                "affected_version": "<8.24.0-r0",
+                "cvssV3_severity": "UNSPECIFIED",
+                "fixed_version": "8.24.0-r0",
+                "purls": [
+                  "pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=alpine-3.24.4&upstream=curl"
+                ],
+                "security-severity": "3.1",
+                "tags": [
+                  "UNSPECIFIED"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-111952",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-111952"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-111952?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C8.24.0-r0",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                                 |\n|Package         pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=alpine-3.24.4&upstream=curl  |\n|Affected range  <8.24.0-r0                                                                       |\n|Fixed version   8.24.0-r0                                                                        |\n"
+              },
+              "properties": {
+                "affected_version": "<8.24.0-r0",
+                "cvssV3_severity": "UNSPECIFIED",
+                "fixed_version": "8.24.0-r0",
+                "purls": [
+                  "pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=alpine-3.24.4&upstream=curl"
+                ],
+                "security-severity": "3.1",
+                "tags": [
+                  "UNSPECIFIED"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-111954",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-111954"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-111954?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C8.24.0-r0",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                                 |\n|Package         pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=alpine-3.24.4&upstream=curl  |\n|Affected range  <8.24.0-r0                                                                       |\n|Fixed version   8.24.0-r0                                                                        |\n"
+              },
+              "properties": {
+                "affected_version": "<8.24.0-r0",
+                "cvssV3_severity": "UNSPECIFIED",
+                "fixed_version": "8.24.0-r0",
+                "purls": [
+                  "pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=alpine-3.24.4&upstream=curl"
+                ],
+                "security-severity": "3.1",
+                "tags": [
+                  "UNSPECIFIED"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-124333",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-124333"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-124333?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C8.24.0-r0",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                                 |\n|Package         pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=alpine-3.24.4&upstream=curl  |\n|Affected range  <8.24.0-r0                                                                       |\n|Fixed version   8.24.0-r0                                                                        |\n"
+              },
+              "properties": {
+                "affected_version": "<8.24.0-r0",
+                "cvssV3_severity": "UNSPECIFIED",
+                "fixed_version": "8.24.0-r0",
+                "purls": [
+                  "pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=alpine-3.24.4&upstream=curl"
+                ],
+                "security-severity": "3.1",
+                "tags": [
+                  "UNSPECIFIED"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-124334",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-124334"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-124334?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C8.24.0-r0",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                                 |\n|Package         pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=alpine-3.24.4&upstream=curl  |\n|Affected range  <8.24.0-r0                                                                       |\n|Fixed version   8.24.0-r0                                                                        |\n"
+              },
+              "properties": {
+                "affected_version": "<8.24.0-r0",
+                "cvssV3_severity": "UNSPECIFIED",
+                "fixed_version": "8.24.0-r0",
+                "purls": [
+                  "pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=alpine-3.24.4&upstream=curl"
+                ],
+                "security-severity": "3.1",
+                "tags": [
+                  "UNSPECIFIED"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-125700",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-125700"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-125700?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C8.24.0-r0",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                                 |\n|Package         pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=alpine-3.24.4&upstream=curl  |\n|Affected range  <8.24.0-r0                                                                       |\n|Fixed version   8.24.0-r0                                                                        |\n"
+              },
+              "properties": {
+                "affected_version": "<8.24.0-r0",
+                "cvssV3_severity": "UNSPECIFIED",
+                "fixed_version": "8.24.0-r0",
+                "purls": [
+                  "pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=alpine-3.24.4&upstream=curl"
+                ],
+                "security-severity": "3.1",
+                "tags": [
+                  "UNSPECIFIED"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-125701",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-125701"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-125701?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C8.24.0-r0",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                                 |\n|Package         pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=alpine-3.24.4&upstream=curl  |\n|Affected range  <8.24.0-r0                                                                       |\n|Fixed version   8.24.0-r0                                                                        |\n"
+              },
+              "properties": {
+                "affected_version": "<8.24.0-r0",
+                "cvssV3_severity": "UNSPECIFIED",
+                "fixed_version": "8.24.0-r0",
+                "purls": [
+                  "pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=alpine-3.24.4&upstream=curl"
+                ],
+                "security-severity": "3.1",
+                "tags": [
+                  "UNSPECIFIED"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-38753",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-38753"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-38753?s=alpine&n=busybox&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C1.38.0-r10",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                                        |\n|Package         pkg:apk/alpine/ssl_client@1.37.0-r32?arch=x86_64&distro=alpine-3.24.4&upstream=busybox  |\n|Affected range  <1.38.0-r10                                                                             |\n|Fixed version   1.38.0-r10                                                                              |\n"
+              },
+              "properties": {
+                "affected_version": "<1.38.0-r10",
+                "cvssV3_severity": "UNSPECIFIED",
+                "fixed_version": "1.38.0-r10",
+                "purls": [
+                  "pkg:apk/alpine/ssl_client@1.37.0-r32?arch=x86_64&distro=alpine-3.24.4&upstream=busybox"
+                ],
+                "security-severity": "3.1",
+                "tags": [
+                  "UNSPECIFIED"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-38754",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-38754"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-38754?s=alpine&n=busybox&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C1.38.0-r2",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                                        |\n|Package         pkg:apk/alpine/ssl_client@1.37.0-r32?arch=x86_64&distro=alpine-3.24.4&upstream=busybox  |\n|Affected range  <1.38.0-r2                                                                              |\n|Fixed version   1.38.0-r2                                                                               |\n"
+              },
+              "properties": {
+                "affected_version": "<1.38.0-r2",
+                "cvssV3_severity": "UNSPECIFIED",
+                "fixed_version": "1.38.0-r2",
+                "purls": [
+                  "pkg:apk/alpine/ssl_client@1.37.0-r32?arch=x86_64&distro=alpine-3.24.4&upstream=busybox"
+                ],
+                "security-severity": "3.1",
+                "tags": [
+                  "UNSPECIFIED"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-56392",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-56392"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-56392?s=alpine&n=coreutils&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C%3D9.11-r0",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                   |\n|Package         pkg:apk/alpine/coreutils@9.11-r0?arch=x86_64&distro=alpine-3.24.4  |\n|Affected range  <=9.11-r0                                                          |\n|Fixed version   not fixed                                                          |\n"
+              },
+              "properties": {
+                "affected_version": "<=9.11-r0",
+                "cvssV3_severity": "LOW",
+                "fixed_version": "not fixed",
+                "purls": [
+                  "pkg:apk/alpine/coreutils@9.11-r0?arch=x86_64&distro=alpine-3.24.4"
+                ],
+                "security-severity": "1.8",
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2016-2781",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2016-2781"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2016-2781?s=alpine&n=coreutils&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C%3D9.11-r0",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                   |\n|Package         pkg:apk/alpine/coreutils@9.11-r0?arch=x86_64&distro=alpine-3.24.4  |\n|Affected range  <=9.11-r0                                                          |\n|Fixed version   not fixed                                                          |\n"
+              },
+              "properties": {
+                "affected_version": "<=9.11-r0",
+                "cvssV3_severity": "MEDIUM",
+                "fixed_version": "not fixed",
+                "purls": [
+                  "pkg:apk/alpine/coreutils@9.11-r0?arch=x86_64&distro=alpine-3.24.4"
+                ],
+                "security-severity": "4.6",
+                "tags": [
+                  "MEDIUM"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-56391",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-56391"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-56391?s=alpine&n=coreutils&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C%3D9.11-r0",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                   |\n|Package         pkg:apk/alpine/coreutils@9.11-r0?arch=x86_64&distro=alpine-3.24.4  |\n|Affected range  <=9.11-r0                                                          |\n|Fixed version   not fixed                                                          |\n"
+              },
+              "properties": {
+                "affected_version": "<=9.11-r0",
+                "cvssV3_severity": "MEDIUM",
+                "fixed_version": "not fixed",
+                "purls": [
+                  "pkg:apk/alpine/coreutils@9.11-r0?arch=x86_64&distro=alpine-3.24.4"
+                ],
+                "security-severity": "4.6",
+                "tags": [
+                  "MEDIUM"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-96512",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-96512"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-96512?s=alpine&n=sudo&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C1.9.17_p2-r4",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                   |\n|Package         pkg:apk/alpine/sudo@1.9.17_p2-r2?arch=x86_64&distro=alpine-3.24.4  |\n|Affected range  <1.9.17_p2-r4                                                      |\n|Fixed version   1.9.17_p2-r4                                                       |\n"
+              },
+              "properties": {
+                "affected_version": "<1.9.17_p2-r4",
+                "cvssV3_severity": "HIGH",
+                "fixed_version": "1.9.17_p2-r4",
+                "purls": [
+                  "pkg:apk/alpine/sudo@1.9.17_p2-r2?arch=x86_64&distro=alpine-3.24.4"
+                ],
+                "security-severity": "7.8",
+                "tags": [
+                  "HIGH"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-107891",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-107891"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-107891?s=alpine&n=musl&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C1.2.6-r6",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                               |\n|Package         pkg:apk/alpine/musl@1.2.6-r3?arch=x86_64&distro=alpine-3.24.4  |\n|Affected range  <1.2.6-r6                                                      |\n|Fixed version   1.2.6-r6                                                       |\n"
+              },
+              "properties": {
+                "affected_version": "<1.2.6-r6",
+                "cvssV3_severity": "HIGH",
+                "fixed_version": "1.2.6-r6",
+                "purls": [
+                  "pkg:apk/alpine/musl@1.2.6-r3?arch=x86_64&distro=alpine-3.24.4"
+                ],
+                "security-severity": "8.1",
+                "tags": [
+                  "HIGH"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-119586",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-119586"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-119586?s=alpine&n=sqlite&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C3.55.0-r0",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                                       |\n|Package         pkg:apk/alpine/sqlite-libs@3.54.1-r0?arch=x86_64&distro=alpine-3.24.4&upstream=sqlite  |\n|Affected range  <3.55.0-r0                                                                             |\n|Fixed version   3.55.0-r0                                                                              |\n"
+              },
+              "properties": {
+                "affected_version": "<3.55.0-r0",
+                "cvssV3_severity": "HIGH",
+                "fixed_version": "3.55.0-r0",
+                "purls": [
+                  "pkg:apk/alpine/sqlite-libs@3.54.1-r0?arch=x86_64&distro=alpine-3.24.4&upstream=sqlite"
+                ],
+                "security-severity": "8.5",
+                "tags": [
+                  "HIGH"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-140044",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-140044"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-140044?s=alpine&n=busybox&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C1.38.0-r9",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                                        |\n|Package         pkg:apk/alpine/ssl_client@1.37.0-r32?arch=x86_64&distro=alpine-3.24.4&upstream=busybox  |\n|Affected range  <1.38.0-r9                                                                              |\n|Fixed version   1.38.0-r9                                                                               |\n"
+              },
+              "properties": {
+                "affected_version": "<1.38.0-r9",
+                "cvssV3_severity": "HIGH",
+                "fixed_version": "1.38.0-r9",
+                "purls": [
+                  "pkg:apk/alpine/ssl_client@1.37.0-r32?arch=x86_64&distro=alpine-3.24.4&upstream=busybox"
+                ],
+                "security-severity": "8.7",
+                "tags": [
+                  "HIGH"
+                ]
+              }
+            }
+          ],
+          "version": "1.28.0"
+        }
+      },
+      "results": [
+        {
+          "ruleId": "CVE-2026-111480",
+          "ruleIndex": 0,
+          "kind": "fail",
+          "level": "none",
+          "message": {
+            "text": "Vulnerability   :CVE-2026-111480                                                                  \nSeverity        :UNSPECIFIED                                                                      \nPackage         :pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=alpine-3.24.4&upstream=curl  \nAffected range  :<8.24.0-r0                                                                       \nFixed version   :8.24.0-r0                                                                        \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/libcurl.so.4.8.0"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-111481",
+          "ruleIndex": 1,
+          "kind": "fail",
+          "level": "none",
+          "message": {
+            "text": "Vulnerability   :CVE-2026-111481                                                                  \nSeverity        :UNSPECIFIED                                                                      \nPackage         :pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=alpine-3.24.4&upstream=curl  \nAffected range  :<8.24.0-r0                                                                       \nFixed version   :8.24.0-r0                                                                        \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/libcurl.so.4.8.0"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-111484",
+          "ruleIndex": 2,
+          "kind": "fail",
+          "level": "none",
+          "message": {
+            "text": "Vulnerability   :CVE-2026-111484                                                                  \nSeverity        :UNSPECIFIED                                                                      \nPackage         :pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=alpine-3.24.4&upstream=curl  \nAffected range  :<8.24.0-r0                                                                       \nFixed version   :8.24.0-r0                                                                        \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/libcurl.so.4.8.0"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-111878",
+          "ruleIndex": 3,
+          "kind": "fail",
+          "level": "none",
+          "message": {
+            "text": "Vulnerability   :CVE-2026-111878                                                                  \nSeverity        :UNSPECIFIED                                                                      \nPackage         :pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=alpine-3.24.4&upstream=curl  \nAffected range  :<8.24.0-r0                                                                       \nFixed version   :8.24.0-r0                                                                        \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/libcurl.so.4.8.0"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-111950",
+          "ruleIndex": 4,
+          "kind": "fail",
+          "level": "none",
+          "message": {
+            "text": "Vulnerability   :CVE-2026-111950                                                                  \nSeverity        :UNSPECIFIED                                                                      \nPackage         :pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=alpine-3.24.4&upstream=curl  \nAffected range  :<8.24.0-r0                                                                       \nFixed version   :8.24.0-r0                                                                        \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/libcurl.so.4.8.0"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-111951",
+          "ruleIndex": 5,
+          "kind": "fail",
+          "level": "none",
+          "message": {
+            "text": "Vulnerability   :CVE-2026-111951                                                                  \nSeverity        :UNSPECIFIED                                                                      \nPackage         :pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=alpine-3.24.4&upstream=curl  \nAffected range  :<8.24.0-r0                                                                       \nFixed version   :8.24.0-r0                                                                        \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/libcurl.so.4.8.0"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-111952",
+          "ruleIndex": 6,
+          "kind": "fail",
+          "level": "none",
+          "message": {
+            "text": "Vulnerability   :CVE-2026-111952                                                                  \nSeverity        :UNSPECIFIED                                                                      \nPackage         :pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=alpine-3.24.4&upstream=curl  \nAffected range  :<8.24.0-r0                                                                       \nFixed version   :8.24.0-r0                                                                        \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/libcurl.so.4.8.0"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-111954",
+          "ruleIndex": 7,
+          "kind": "fail",
+          "level": "none",
+          "message": {
+            "text": "Vulnerability   :CVE-2026-111954                                                                  \nSeverity        :UNSPECIFIED                                                                      \nPackage         :pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=alpine-3.24.4&upstream=curl  \nAffected range  :<8.24.0-r0                                                                       \nFixed version   :8.24.0-r0                                                                        \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/libcurl.so.4.8.0"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-124333",
+          "ruleIndex": 8,
+          "kind": "fail",
+          "level": "none",
+          "message": {
+            "text": "Vulnerability   :CVE-2026-124333                                                                  \nSeverity        :UNSPECIFIED                                                                      \nPackage         :pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=alpine-3.24.4&upstream=curl  \nAffected range  :<8.24.0-r0                                                                       \nFixed version   :8.24.0-r0                                                                        \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/libcurl.so.4.8.0"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-124334",
+          "ruleIndex": 9,
+          "kind": "fail",
+          "level": "none",
+          "message": {
+            "text": "Vulnerability   :CVE-2026-124334                                                                  \nSeverity        :UNSPECIFIED                                                                      \nPackage         :pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=alpine-3.24.4&upstream=curl  \nAffected range  :<8.24.0-r0                                                                       \nFixed version   :8.24.0-r0                                                                        \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/libcurl.so.4.8.0"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-125700",
+          "ruleIndex": 10,
+          "kind": "fail",
+          "level": "none",
+          "message": {
+            "text": "Vulnerability   :CVE-2026-125700                                                                  \nSeverity        :UNSPECIFIED                                                                      \nPackage         :pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=alpine-3.24.4&upstream=curl  \nAffected range  :<8.24.0-r0                                                                       \nFixed version   :8.24.0-r0                                                                        \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/libcurl.so.4.8.0"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-125701",
+          "ruleIndex": 11,
+          "kind": "fail",
+          "level": "none",
+          "message": {
+            "text": "Vulnerability   :CVE-2026-125701                                                                  \nSeverity        :UNSPECIFIED                                                                      \nPackage         :pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=alpine-3.24.4&upstream=curl  \nAffected range  :<8.24.0-r0                                                                       \nFixed version   :8.24.0-r0                                                                        \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/libcurl.so.4.8.0"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-38753",
+          "ruleIndex": 12,
+          "kind": "fail",
+          "level": "none",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-38753                                                                          \nSeverity         :UNSPECIFIED                                                                             \nPackage          :pkg:apk/alpine/ssl_client@1.37.0-r32?arch=x86_64&distro=alpine-3.24.4&upstream=busybox  \nAffected range   :<1.38.0-r10                                                                             \nFixed version    :1.38.0-r10                                                                              \nEPSS Score       :0.001450                                                                                \nEPSS Percentile  :0.038460                                                                                \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/bin/ssl_client"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-38754",
+          "ruleIndex": 13,
+          "kind": "fail",
+          "level": "none",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-38754                                                                          \nSeverity         :UNSPECIFIED                                                                             \nPackage          :pkg:apk/alpine/ssl_client@1.37.0-r32?arch=x86_64&distro=alpine-3.24.4&upstream=busybox  \nAffected range   :<1.38.0-r2                                                                              \nFixed version    :1.38.0-r2                                                                               \nEPSS Score       :0.002350                                                                                \nEPSS Percentile  :0.152450                                                                                \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/bin/ssl_client"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-56392",
+          "ruleIndex": 14,
+          "kind": "fail",
+          "level": "note",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-56392                                                     \nSeverity         :LOW                                                                \nPackage          :pkg:apk/alpine/coreutils@9.11-r0?arch=x86_64&distro=alpine-3.24.4  \nAffected range   :<=9.11-r0                                                          \nFixed version    :not fixed                                                          \nEPSS Score       :0.001460                                                           \nEPSS Percentile  :0.038830                                                           \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/bin/coreutils"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/libexec/coreutils/libstdbuf.so"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2016-2781",
+          "ruleIndex": 15,
+          "kind": "fail",
+          "level": "warning",
+          "message": {
+            "text": "Vulnerability    :CVE-2016-2781                                                      \nSeverity         :MEDIUM                                                             \nPackage          :pkg:apk/alpine/coreutils@9.11-r0?arch=x86_64&distro=alpine-3.24.4  \nAffected range   :<=9.11-r0                                                          \nFixed version    :not fixed                                                          \nEPSS Score       :0.004250                                                           \nEPSS Percentile  :0.386320                                                           \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/bin/coreutils"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/libexec/coreutils/libstdbuf.so"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-56391",
+          "ruleIndex": 16,
+          "kind": "fail",
+          "level": "warning",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-56391                                                     \nSeverity         :MEDIUM                                                             \nPackage          :pkg:apk/alpine/coreutils@9.11-r0?arch=x86_64&distro=alpine-3.24.4  \nAffected range   :<=9.11-r0                                                          \nFixed version    :not fixed                                                          \nEPSS Score       :0.001310                                                           \nEPSS Percentile  :0.027860                                                           \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/bin/coreutils"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/libexec/coreutils/libstdbuf.so"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-96512",
+          "ruleIndex": 17,
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-96512                                                     \nSeverity         :HIGH                                                               \nPackage          :pkg:apk/alpine/sudo@1.9.17_p2-r2?arch=x86_64&distro=alpine-3.24.4  \nAffected range   :<1.9.17_p2-r4                                                      \nFixed version    :1.9.17_p2-r4                                                       \nEPSS Score       :0.003210                                                           \nEPSS Percentile  :0.268310                                                           \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/sudo.conf"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/sudo_logsrvd.conf"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/sudoers"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/bin/cvtsudoers"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/bin/sudo"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/bin/sudoreplay"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/sudo/audit_json.so"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/sudo/group_file.so"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/sudo/libsudo_util.so.0.0.0"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/sudo/sudo_intercept.so"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/sudo/sudo_noexec.so"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/sudo/sudoers.so"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/sudo/system_group.so"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/sbin/sudo_logsrvd"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/sbin/sudo_sendlog"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/sbin/visudo"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-107891",
+          "ruleIndex": 18,
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-107891                                                \nSeverity         :HIGH                                                           \nPackage          :pkg:apk/alpine/musl@1.2.6-r3?arch=x86_64&distro=alpine-3.24.4  \nAffected range   :<1.2.6-r6                                                      \nFixed version    :1.2.6-r6                                                       \nEPSS Score       :0.005490                                                       \nEPSS Percentile  :0.475260                                                       \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/ld-musl-x86_64.so.1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-119586",
+          "ruleIndex": 19,
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-119586                                                                        \nSeverity         :HIGH                                                                                   \nPackage          :pkg:apk/alpine/sqlite-libs@3.54.1-r0?arch=x86_64&distro=alpine-3.24.4&upstream=sqlite  \nAffected range   :<3.55.0-r0                                                                             \nFixed version    :3.55.0-r0                                                                              \nEPSS Score       :0.015770                                                                               \nEPSS Percentile  :0.766730                                                                               \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/libsqlite3.so.3.54.1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-140044",
+          "ruleIndex": 20,
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-140044                                                                         \nSeverity         :HIGH                                                                                    \nPackage          :pkg:apk/alpine/ssl_client@1.37.0-r32?arch=x86_64&distro=alpine-3.24.4&upstream=busybox  \nAffected range   :<1.38.0-r9                                                                              \nFixed version    :1.38.0-r9                                                                               \nEPSS Score       :0.007260                                                                                \nEPSS Percentile  :0.558010                                                                                \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/bin/ssl_client"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -4,7 +4,7 @@ Interfaz web ligera y autocontenida para administrar un servidor WireGuard sobre
 
 > Estado: candidata técnica. La construcción, el arranque, la interfaz `wg0` y una conexión externa desde un cliente iOS sobre red móvil fueron verificados en Docker Desktop/WSL2. Valide igualmente el comportamiento en su propio router, proveedor de Internet y sistema operativo antes de usarlo en producción.
 
-> `latest` y `0.2.0-security.20261209` contienen la actualización de seguridad del 9 de diciembre de 2026 para Linux amd64. `beta` conserva la versión anterior. La [validación del 11 de diciembre](docs/scout-audit/2026-12-11/INFORME.md) confirmó el mismo digest y recomendó mantener la imagen publicada.
+> **Publicación del 16 de diciembre de 2026.** `latest`, `beta` y `0.2.0-ls133-rc.20261216` apuntan al mismo índice OCI para Linux amd64. La versión usa LinuxServer WireGuard **ls133** y Alpine **3.24.4**. Para volver a la imagen del 9 de diciembre, use `0.2.0-security.20261209`. [Informe y pruebas](docs/scout-audit/2026-12-16/INFORME.md).
 
 ## Arquitectura
 
@@ -74,7 +74,7 @@ Edite `.env` antes del primer arranque. El archivo real está excluido de Git po
 
 | Variable | Valor recomendado | Descripción |
 | --- | --- | --- |
-| `IMAGE_TAG` | `latest` | Canal recomendado. `0.2.0-security.20261209` identifica esta publicación y `beta` conserva la versión anterior. |
+| `IMAGE_TAG` | `latest` | `beta` y `0.2.0-ls133-rc.20261216` seleccionan la misma imagen. Para reversión use `0.2.0-security.20261209`. |
 | `ADMIN_PASSWORD` | frase única de 16+ caracteres | Contraseña inicial de la GUI. Sólo se utiliza para inicializar un volumen nuevo. |
 | `SERVER_ENDPOINT` | `vpn.example.com` | IP pública o nombre DNS público del servidor, sin `http://`, `https://`, ruta ni puerto. |
 | `SERVER_PORT` | `51820` | Puerto UDP publicado por Docker, abierto en el firewall y reenviado por el router. |
@@ -134,7 +134,7 @@ docker compose logs --no-log-prefix wireguard-gui
 docker exec wireguard-gui wg show
 ```
 
-`IMAGE_TAG=latest` selecciona la versión recomendada. `IMAGE_TAG=0.2.0-security.20261209` selecciona esta publicación y `IMAGE_TAG=beta` selecciona la versión anterior. [Imagen en Docker Hub](https://hub.docker.com/r/alejandroromeroa/wireguard-gui).
+Para fijar esta publicación configure `IMAGE_TAG=0.2.0-ls133-rc.20261216`. [Imagen en Docker Hub](https://hub.docker.com/r/alejandroromeroa/wireguard-gui).
 
 ### 5. Construir localmente
 

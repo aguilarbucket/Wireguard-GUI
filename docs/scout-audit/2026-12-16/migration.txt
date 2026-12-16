@@ -1,0 +1,2 @@
+PASS created a synthetic peer on the published version
+PASS retained session, server identity, kernel peer and exact client profile on alejandroromeroa/wireguard-gui:0.2.0-ls133-rc.20261216
