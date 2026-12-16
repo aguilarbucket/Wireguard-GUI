@@ -1,4 +1,5 @@
-ARG BASE_IMAGE=lscr.io/linuxserver/wireguard@sha256:30fcd4e2d5793935e3e3d913e3e874ecee27bc2bf01b2cb824a5cb01e02a1043
+# LinuxServer.io WireGuard 1.0.20260223-r0-ls133, Alpine v3.24.
+ARG BASE_IMAGE=lscr.io/linuxserver/wireguard@sha256:cec2e8d6ea0502079f8f175e5bfe07f4d89511cd036a3536fe2a5e3d117df4cb
 FROM ${BASE_IMAGE} AS alpine-stable
 
 RUN test "$(cut -d. -f1,2 /etc/alpine-release)" = 3.24 \
@@ -18,7 +19,7 @@ RUN /opt/wireguard-gui/venv/bin/pip install --no-cache-dir -r /opt/wireguard-gui
 FROM alpine-stable
 
 ARG BUILD_DATE
-ARG VERSION=0.2.0+security.20261209
+ARG VERSION=0.2.0-ls133-rc.20261216
 ARG VCS_REF
 LABEL org.opencontainers.image.title="WireGuard GUI" \
       org.opencontainers.image.description="Interfaz web ligera para administrar WireGuard sobre la imagen de LinuxServer.io" \
