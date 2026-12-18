@@ -1,0 +1,7 @@
+BROWSER msedge 159.0.4402.55
+IMAGE wireguard-gui:0.2.0-edge-rc.20261218
+PASS health, login, GUI assets and JavaScript, authenticated API, CSRF
+PASS create from GUI, config and QR, WireGuard handshake, ICMP 3/3 and traffic counters
+PASS enable and disable in kernel, restart with preserved state and key, client reconnection and peer deletion
+PASS browser JavaScript without page errors
+PASS isolated Docker resources removed

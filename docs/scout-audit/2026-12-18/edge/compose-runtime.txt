@@ -1,0 +1,4 @@
+PASS Compose health=healthy manifest=sha256:dfe8694831761717fb9fa5f062ab84241ba0f1aca08f27ee525f4d3b2191db10
+PASS S6 svc-wggui up (pid 311 pgid 311) 6 seconds
+PASS WireGuard wg0 UDP/51820
+PASS seis mínimos APK y repositorios oficiales Edge tras el arranque

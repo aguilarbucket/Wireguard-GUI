@@ -1,0 +1,3 @@
+PASS published digest: seeded persistent peer and client profile
+PASS Edge: API, SQLite peer and byte-identical client profile after migration
+PASS Edge: WireGuard server identity and kernel peer preserved
