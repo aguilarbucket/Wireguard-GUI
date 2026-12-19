@@ -1,6 +1,6 @@
 # WireGuard GUI sobre Alpine Edge · latest y betaedge
 
-**18 de diciembre de 2026 UTC · Linux amd64 · publicada como `latest` y `betaedge`**
+**Linux amd64 · `betaedge` publicado el 18 de diciembre de 2026 UTC · `latest` promovido el 19 de diciembre de 2026 UTC**
 
 El preflight resolvió conjuntamente los seis mínimos, los subpaquetes de ejecución y las dependencias de WireGuard y Python. La candidata se construyó a partir de la base oficial LinuxServer Edge y usa exclusivamente los repositorios HTTPS de Alpine `edge/main` y `edge/community`.
 
