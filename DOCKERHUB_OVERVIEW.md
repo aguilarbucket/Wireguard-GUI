@@ -23,6 +23,19 @@ docker pull alejandroromeroa/wireguard-gui:betaedge
 El índice OCI publicado es `sha256:a804d4c546be273fbca4280426b87aae1cd08bd431aaa7deb6d89685497ae5fb`. Docker Scout reportó cero CVE sobre el SBOM publicado, con las 22 CVE objetivo ausentes. Las pruebas de S6, GUI, Compose, túnel WireGuard y migración pasaron en Docker Desktop. Alpine aún marca tres CVE de Coreutils como posiblemente aplicables. `latest` y `beta` siguen en el canal Alpine 3.24.
 [Informe y evidencias de `betaedge`](https://github.com/aguilarbucket/Wireguard-GUI/blob/main/docs/scout-audit/2026-12-18/edge/INFORME.md).
 
+### Mitigaciones verificadas en el digest de Alpine Edge
+
+| Paquetes de ejecución | Revisión instalada | CVE objetivo ausentes en Scout |
+| --- | --- | ---: |
+| `curl`, `libcurl` | `8.24.0-r0` | 12 |
+| `busybox`, `busybox-binsh`, `ssl_client` | `1.38.0-r13` | 6 |
+| `shadow` | `4.20.5-r0` | 1 |
+| `sqlite-libs` | `3.55.0-r0` | 1 |
+| `musl`, `musl-utils` | `1.2.6-r7` | 1 |
+| `sudo` | `1.9.17_p2-r4` | 1 |
+
+Los paquetes APK proceden de `edge/main` y `edge/community`. El análisis de Docker Scout del SBOM del registro se ejecutó sin exclusiones. Alpine mantiene en seguimiento tres avisos de `coreutils 9.11-r3`.
+
 ## Inicio rápido
 
 1. Cree una carpeta vacía.
