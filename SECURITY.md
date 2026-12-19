@@ -2,11 +2,11 @@
 
 ## Estado de la imagen publicada
 
-`latest`, `beta` y `0.2.0-ls133-rc.20261216` apuntan al mismo índice OCI para Linux amd64. La versión usa LinuxServer WireGuard **ls133** y Alpine **3.24.4**. Para volver a la imagen del 9 de diciembre, use `0.2.0-security.20261209`.
+`latest` y `betaedge` apuntan a `sha256:a804d4c546be273fbca4280426b87aae1cd08bd431aaa7deb6d89685497ae5fb` en `linux/amd64` sobre Alpine Edge. Scout confirmó cero CVE en el digest publicado, incluidas cero coincidencias con las 22 CVE objetivo. [Versiones APK, pruebas y SARIF](docs/scout-audit/2026-12-18/edge/INFORME.md).
 
-Docker Scout registra 21 CVE en 109 paquetes inventariados, tanto antes como después de la actualización. Hay 0 críticas, 4 altas, 2 medias, 1 baja y 14 sin severidad asignada. Alpine 3.24 confirma los parches de las cuatro altas. Esta compilación incorpora dos correcciones de BusyBox y una de SQLite. Quedan en seguimiento 12 avisos de libcurl y 3 de Coreutils. [Auditoría del manifiesto publicado](docs/scout-audit/2026-12-16/INFORME.md).
+Alpine mantiene tres CVE de Coreutils como posiblemente aplicables a `9.11-r3`. La validación funcional se realizó con el Compose versionado en Docker Desktop. Queda pendiente la comprobación en Alpine-Fénix.
 
-Para instalaciones nuevas use `latest`. Para despliegues críticos fije un digest validado.
+`beta` conserva el digest de reversión `sha256:d14cd83350735088d84f23160c4e26c1bf609ec6229b9c6d57fecbe647489f98` sobre Alpine 3.24. Para fijar una versión, use su digest en Compose.
 
 ## Reporte responsable
 

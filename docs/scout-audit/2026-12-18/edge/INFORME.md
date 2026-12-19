@@ -1,6 +1,6 @@
-# WireGuard GUI sobre Alpine Edge · betaedge
+# WireGuard GUI sobre Alpine Edge · latest y betaedge
 
-**18 de diciembre de 2026 UTC · Linux amd64 · publicada como `betaedge`**
+**18 de diciembre de 2026 UTC · Linux amd64 · publicada como `latest` y `betaedge`**
 
 El preflight resolvió conjuntamente los seis mínimos, los subpaquetes de ejecución y las dependencias de WireGuard y Python. La candidata se construyó a partir de la base oficial LinuxServer Edge y usa exclusivamente los repositorios HTTPS de Alpine `edge/main` y `edge/community`.
 
@@ -40,7 +40,7 @@ docker buildx build --platform linux/amd64 --pull --no-cache \
 
 ## Docker Scout
 
-| Indicador | `latest` publicado | Candidata Edge local |
+| Indicador | `latest` anterior | Candidata Edge local |
 | --- | ---: | ---: |
 | Críticas | 0 | 0 |
 | Altas | 6 | 0 |
@@ -50,7 +50,7 @@ docker buildx build --platform linux/amd64 --pull --no-cache \
 | Coincidencias con las 22 CVE objetivo | 22 | 0 |
 | Total | 25 | 0 |
 
-Docker Scout 1.28.0 analizó el SPDX atestado y también la imagen cargada en Docker, donde indexó 126 paquetes. Reportó cero hallazgos en ambas entradas, sin filtros ni supresiones. `alpine-release` y los PURL identifican Alpine 3.25.0, mientras que las fuentes APK del artefacto son Edge. [SARIF del SBOM atestado](candidate.sarif.json) · [SARIF del escaneo local](candidate-local.sarif.json) · [SARIF de latest](latest.sarif.json).
+Docker Scout 1.28.0 analizó el SPDX atestado y también la imagen cargada en Docker, donde indexó 126 paquetes. Reportó cero hallazgos en ambas entradas, sin filtros ni supresiones. `alpine-release` y los PURL identifican Alpine 3.25.0, mientras que las fuentes APK del artefacto son Edge. [SARIF del SBOM atestado](candidate.sarif.json) · [SARIF del escaneo local](candidate-local.sarif.json) · [SARIF de la publicación anterior](latest.sarif.json).
 
 Alpine todavía marca `coreutils 9.11-r3` en Edge como posiblemente vulnerable para las tres CVE residuales de la referencia. Se conserva esa evaluación del proveedor aunque Scout no las liste en la candidata. [CVE-2016-2781](https://security.alpinelinux.org/vuln/CVE-2016-2781) · [CVE-2026-56391](https://security.alpinelinux.org/vuln/CVE-2026-56391) · [CVE-2026-56392](https://security.alpinelinux.org/vuln/CVE-2026-56392).
 
@@ -62,4 +62,8 @@ La migración desde el digest publicado a la candidata Edge, sobre el mismo volu
 
 El tag [`alejandroromeroa/wireguard-gui:betaedge`](https://hub.docker.com/r/alejandroromeroa/wireguard-gui/tags?name=betaedge) apunta al índice OCI de la candidata local. Docker Hub devolvió el mismo manifiesto Linux amd64 y la misma atestación. Scout 1.28.0 recuperó la procedencia y el SBOM publicado, indexó 107 paquetes y reportó cero hallazgos. [Índice publicado](betaedge-index.json) · [SARIF de Docker Hub](betaedge-registry.sarif.json).
 
-Después de publicar `betaedge`, Docker Hub sigue resolviendo `latest` a `sha256:d14cd83350735088d84f23160c4e26c1bf609ec6229b9c6d57fecbe647489f98`. Queda pendiente la prueba en Alpine-Fénix antes de evaluar una promoción.
+## Promoción a latest
+
+`latest` se promovió a `sha256:a804d4c546be273fbca4280426b87aae1cd08bd431aaa7deb6d89685497ae5fb` el 2026-12-19 UTC con autorización para usar la validación de Docker Desktop. El registro devolvió el mismo índice, manifiesto Linux amd64 y atestación de `betaedge`. El escaneo posterior sobre el digest al que resuelve `latest` confirmó 0 CVE totales, 0 altas, 0 críticas y 0 coincidencias con las 22 objetivo. [Índice de latest](latest-promoted-index.json) · [SARIF posterior a la promoción](latest-promoted.sarif.json) · [Registro de digests](latest-promotion.json).
+
+`beta` conserva el índice anterior `sha256:d14cd83350735088d84f23160c4e26c1bf609ec6229b9c6d57fecbe647489f98` y permite volver a Alpine 3.24 con `IMAGE_TAG=beta`. La validación específica en Alpine-Fénix queda pendiente.

@@ -2,26 +2,17 @@
 
 Interfaz web ligera para administrar un servidor WireGuard sobre la imagen de [LinuxServer.io](https://github.com/linuxserver/docker-wireguard), con una experiencia inspirada en [wg-easy](https://github.com/wg-easy/wg-easy).
 
-### Publicación del 16 de diciembre de 2026
+## `latest` y `betaedge` · Alpine Edge
 
-`latest`, `beta` y `0.2.0-ls133-rc.20261216` apuntan al mismo índice OCI para Linux amd64. La versión usa LinuxServer WireGuard **ls133** y Alpine **3.24.4**. Para volver a la imagen del 9 de diciembre, use `0.2.0-security.20261209`.
-
-Docker Scout registra 21 CVE en 109 paquetes inventariados, tanto antes como después de la actualización. Hay 0 críticas, 4 altas, 2 medias, 1 baja y 14 sin severidad asignada. Alpine 3.24 confirma los parches de las cuatro altas. Esta compilación incorpora dos correcciones de BusyBox y una de SQLite. Scout atribuye 12 avisos a libcurl y 3 a Coreutils.
-
-El índice publicado es `sha256:d14cd83350735088d84f23160c4e26c1bf609ec6229b9c6d57fecbe647489f98`. La regresión verificó GUI, API, handshake WireGuard, tráfico por el túnel y migración de un cliente de prueba con su perfil intacto. [Informe, inventario y resultados](https://github.com/aguilarbucket/Wireguard-GUI/blob/main/docs/scout-audit/2026-12-16/INFORME.md).
-
-**Evaluación de CVE del 16 de diciembre.** Scout cuenta 21 alertas. Alpine 3.24 ya corrige seis. CVE-2026-111484 queda fuera del alcance de este digest: el curl de Alpine Linux usa OpenSSL sin Apple SecTrust, condición necesaria según el [aviso de curl](https://curl.se/docs/CVE-2026-111484.html). Quedan 14 alertas en seguimiento (11 de curl y 3 de Coreutils). Evidencia comunicada a Docker Scout: [musl](https://github.com/docker/scout-cli/issues/248#issuecomment-7571701529), [sudo y BusyBox](https://github.com/docker/scout-cli/issues/266#issuecomment-7571782566) y [SQLite](https://github.com/docker/scout-cli/issues/267#issuecomment-7571781166). Los tres issues siguen abiertos al verificar esta publicación.
-
-## Canal `betaedge` · Alpine Edge
-
-`alejandroromeroa/wireguard-gui:betaedge` es una candidata de prueba para `linux/amd64` sobre Alpine Edge. Para probarla con el Compose del proyecto, configure `IMAGE_TAG=betaedge` en el `.env` de un entorno de ensayo con un volumen `/config` separado.
+`latest` y `betaedge` apuntan al índice OCI `sha256:a804d4c546be273fbca4280426b87aae1cd08bd431aaa7deb6d89685497ae5fb` de WireGuard GUI para `linux/amd64`. La promoción reutilizó el índice, el manifiesto y el SBOM de `betaedge`. Scout reportó **0 CVE** sobre el digest publicado y confirmó la ausencia de las 22 CVE objetivo.
 
 ```bash
-docker pull alejandroromeroa/wireguard-gui:betaedge
+docker pull alejandroromeroa/wireguard-gui:latest
 ```
 
-El índice OCI publicado es `sha256:a804d4c546be273fbca4280426b87aae1cd08bd431aaa7deb6d89685497ae5fb`. Docker Scout reportó cero CVE sobre el SBOM publicado, con las 22 CVE objetivo ausentes. Las pruebas de S6, GUI, Compose, túnel WireGuard y migración pasaron en Docker Desktop. Alpine aún marca tres CVE de Coreutils como posiblemente aplicables. `latest` y `beta` siguen en el canal Alpine 3.24.
-[Informe y evidencias de `betaedge`](https://github.com/aguilarbucket/Wireguard-GUI/blob/main/docs/scout-audit/2026-12-18/edge/INFORME.md).
+El Compose del proyecto usa `latest` por defecto. Para volver a la imagen anterior sobre Alpine 3.24, configure `IMAGE_TAG=beta`. Digest de reversión `sha256:d14cd83350735088d84f23160c4e26c1bf609ec6229b9c6d57fecbe647489f98`.
+
+La validación funcional cubrió S6, GUI, Compose, tráfico por WireGuard y migración con datos de prueba en Docker Desktop. La comprobación específica en Alpine-Fénix queda pendiente. [Informe y evidencia de la promoción](https://github.com/aguilarbucket/Wireguard-GUI/blob/main/docs/scout-audit/2026-12-18/edge/INFORME.md).
 
 ### Mitigaciones verificadas en el digest de Alpine Edge
 
@@ -35,6 +26,16 @@ El índice OCI publicado es `sha256:a804d4c546be273fbca4280426b87aae1cd08bd431aa
 | `sudo` | `1.9.17_p2-r4` | 1 |
 
 Los paquetes APK proceden de `edge/main` y `edge/community`. El análisis de Docker Scout del SBOM del registro se ejecutó sin exclusiones. Alpine mantiene en seguimiento tres avisos de `coreutils 9.11-r3`.
+
+### Publicación anterior del 16 de diciembre de 2026
+
+La publicación del 16 de diciembre usó LinuxServer WireGuard **ls133** y Alpine **3.24.4** para Linux amd64. `beta` conserva ese índice como referencia de reversión.
+
+Docker Scout registra 21 CVE en 109 paquetes inventariados, tanto antes como después de la actualización. Hay 0 críticas, 4 altas, 2 medias, 1 baja y 14 sin severidad asignada. Alpine 3.24 confirma los parches de las cuatro altas. Esta compilación incorpora dos correcciones de BusyBox y una de SQLite. Scout atribuye 12 avisos a libcurl y 3 a Coreutils.
+
+El índice publicado es `sha256:d14cd83350735088d84f23160c4e26c1bf609ec6229b9c6d57fecbe647489f98`. La regresión verificó GUI, API, handshake WireGuard, tráfico por el túnel y migración de un cliente de prueba con su perfil intacto. [Informe, inventario y resultados](https://github.com/aguilarbucket/Wireguard-GUI/blob/main/docs/scout-audit/2026-12-16/INFORME.md).
+
+**Evaluación de CVE del 16 de diciembre.** Scout cuenta 21 alertas. Alpine 3.24 ya corrige seis. CVE-2026-111484 queda fuera del alcance de este digest: el curl de Alpine Linux usa OpenSSL sin Apple SecTrust, condición necesaria según el [aviso de curl](https://curl.se/docs/CVE-2026-111484.html). Quedan 14 alertas en seguimiento (11 de curl y 3 de Coreutils). Evidencia comunicada a Docker Scout: [musl](https://github.com/docker/scout-cli/issues/248#issuecomment-7571701529), [sudo y BusyBox](https://github.com/docker/scout-cli/issues/266#issuecomment-7571782566) y [SQLite](https://github.com/docker/scout-cli/issues/267#issuecomment-7571781166). Los tres issues siguen abiertos al verificar esta publicación.
 
 ## Inicio rápido
 
@@ -88,7 +89,7 @@ services:
 ### `.env`
 
 ```dotenv
-# latest y beta apuntan a la publicación del 16 de diciembre.
+# latest y betaedge usan Alpine Edge. beta conserva la imagen anterior.
 IMAGE_TAG=latest
 
 # Obligatorio: use una frase única de al menos 12 caracteres; se recomiendan 16 o más.
@@ -131,7 +132,7 @@ TRUSTED_PROXY_COUNT=0
 
 | Variable | Qué debe colocar | Errores frecuentes |
 | --- | --- | --- |
-| `IMAGE_TAG` | `latest` normalmente. Use `0.2.0-ls133-rc.20261216` para esta publicación o `0.2.0-security.20261209` para la anterior. | Suponer que una etiqueta móvil fija un digest. |
+| `IMAGE_TAG` | `latest` o `betaedge` para Alpine Edge. Use `beta` para reversión a Alpine 3.24. | Suponer que una etiqueta móvil fija un digest. |
 | `ADMIN_PASSWORD` | Contraseña única de 12+ caracteres. | Dejar el placeholder. Cambiarla en `.env` después del primer arranque no reemplaza la almacenada en `./config`. |
 | `SERVER_ENDPOINT` | IP pública o DNS como `vpn.example.com`. | Agregar `https://`, una ruta o `:51820`. El puerto se configura aparte. |
 | `SERVER_PORT` | Puerto UDP externo e interno, normalmente `51820`. | Abrir sólo TCP o usar un puerto diferente en el router y el cliente. |
