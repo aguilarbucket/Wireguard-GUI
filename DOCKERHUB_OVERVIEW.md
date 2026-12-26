@@ -14,6 +14,18 @@ El Compose del proyecto usa `latest` por defecto. Para volver a la imagen anteri
 
 La validación funcional cubrió S6, GUI, Compose, tráfico por WireGuard y migración con datos de prueba en Docker Desktop. La comprobación específica en Alpine-Fénix queda pendiente. [Informe y evidencia de la promoción](https://github.com/aguilarbucket/Wireguard-GUI/blob/main/docs/scout-audit/2026-12-18/edge/INFORME.md).
 
+### Comparación con LinuxServer `ls135` · 26 de diciembre de 2026
+
+La publicación oficial del 24 de diciembre sigue en Alpine 3.24.4. Mantiene WireGuard Tools `1.0.20260223` y actualiza BusyBox a `1.37.0-r35` y `apk-tools` a `3.0.13-r0`. WireGuard GUI conserva el digest publicado de `latest` sobre Alpine Edge.
+
+| Docker Scout (`linux/amd64`) | WireGuard GUI `latest` | LinuxServer `ls135` |
+| --- | ---: | ---: |
+| CVE únicas | 0 | 106 |
+| Críticas / altas | 0 / 0 | 12 / 47 |
+| De las 22 CVE objetivo | 0 | 20 |
+
+El escaneo de LinuxServer incluye CoreDNS y sus dependencias en la imagen de fábrica. El informe registra los APK comparados y los digests de ambos escaneos. [Diff completo](https://github.com/aguilarbucket/Wireguard-GUI/blob/main/docs/scout-audit/2026-12-26/LS135.md) · [Publicación de LinuxServer](https://github.com/linuxserver/docker-wireguard/releases/tag/1.0.20260223-r0-ls135).
+
 ### Mitigaciones verificadas en el digest de Alpine Edge
 
 | Paquetes de ejecución | Revisión instalada | CVE objetivo ausentes en Scout |
