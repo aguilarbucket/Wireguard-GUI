@@ -39,7 +39,19 @@ El escaneo de LinuxServer incluye CoreDNS y sus dependencias en la imagen de fá
 | `musl`, `musl-utils` | `1.2.6-r7` | 1 |
 | `sudo` | `1.9.17_p2-r4` | 1 |
 
-Los paquetes APK proceden de `edge/main` y `edge/community`. El análisis de Docker Scout del SBOM del registro se ejecutó sin exclusiones. Alpine mantiene en seguimiento tres avisos de `coreutils 9.11-r3`.
+Los paquetes APK proceden de `edge/main` y `edge/community`. El análisis de Docker Scout del SBOM del registro se ejecutó sin exclusiones.
+
+### Coreutils en Alpine Edge · estado al 26 de diciembre de 2026
+
+El índice firmado de `edge/main` ofrece `coreutils 9.11-r3`, la versión instalada en `latest`. Scout registró cero hallazgos en el digest publicado. Alpine mantiene abiertos estos tres avisos para la revisión instalada.
+
+| CVE | Componente | Estado del parche |
+| --- | --- | --- |
+| `CVE-2016-2781` | `chroot` | Sin revisión corregida confirmada en Alpine Edge. |
+| `CVE-2026-56391` | `uniq` | Corregida en GNU, pendiente en el APK de Alpine Edge. |
+| `CVE-2026-56392` | `unexpand` | Corregida en GNU, pendiente en el APK de Alpine Edge. |
+
+`latest` conserva el digest publicado. La revisión de una nueva candidata queda pendiente hasta que Alpine Edge publique las correcciones oficiales. [Informe y fuentes](docs/scout-audit/2026-12-26/COREUTILS.md).
 
 > **Publicación del 16 de diciembre de 2026.** La publicación del 16 de diciembre usó LinuxServer WireGuard **ls133** y Alpine **3.24.4** para Linux amd64. `beta` conserva ese índice como referencia de reversión. [Informe y pruebas](docs/scout-audit/2026-12-16/INFORME.md).
 

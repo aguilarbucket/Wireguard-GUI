@@ -4,7 +4,7 @@
 
 `latest` y `betaedge` apuntan a `sha256:a804d4c546be273fbca4280426b87aae1cd08bd431aaa7deb6d89685497ae5fb` en `linux/amd64` sobre Alpine Edge. Scout confirmó cero CVE en el digest publicado, incluidas cero coincidencias con las 22 CVE objetivo. [Versiones APK, pruebas y SARIF](docs/scout-audit/2026-12-18/edge/INFORME.md).
 
-Alpine mantiene tres CVE de Coreutils como posiblemente aplicables a `9.11-r3`. La validación funcional se realizó con el Compose versionado en Docker Desktop. Queda pendiente la comprobación en Alpine-Fénix.
+Alpine mantiene `CVE-2016-2781`, `CVE-2026-56391` y `CVE-2026-56392` como posiblemente aplicables a Coreutils `9.11-r3`. La revisión de una nueva candidata queda pendiente hasta que Alpine Edge publique correcciones oficiales. [Estado y fuentes por CVE](docs/scout-audit/2026-12-26/COREUTILS.md). La validación funcional se realizó con el Compose versionado en Docker Desktop. Queda pendiente la comprobación en Alpine-Fénix.
 
 `beta` conserva el digest de reversión `sha256:d14cd83350735088d84f23160c4e26c1bf609ec6229b9c6d57fecbe647489f98` sobre Alpine 3.24. Para fijar una versión, use su digest en Compose.
 
